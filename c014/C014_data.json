@@ -1,0 +1,949 @@
+{
+ "code": "CTNE 014",
+ "episode": 14,
+ "newsDate": "2026-11-19",
+ "publishDate": "2026-11-30",
+ "title": "Will Coffee Cost More?",
+ "field": "Environment & Weather",
+ "reporter": "Ben Carter",
+ "youtubeId": "URUUA8HL-eU",
+ "thumbnail": "C014_thumb.jpg",
+ "worksheetUrl": "",
+ "sentences": [
+  {
+   "id": "D1",
+   "text": "Forecasters say this year's El Niño could become the strongest on record, and it's set to peak around December.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "say",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 2,
+     "answer": "this",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 6,
+     "answer": "could",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "become",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 10,
+     "answer": "on",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "record",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 13,
+     "answer": "it's",
+     "type": "contraction",
+     "inVideo": true
+    },
+    {
+     "index": 14,
+     "answer": "set",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 15,
+     "answer": "to",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 16,
+     "answer": "peak",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'it's set to peak' runs together: its-SET-tuh-peek. 'on record' links: on-REC-erd.",
+   "audio": "C014_D01.mp3"
+  },
+  {
+   "id": "D2",
+   "text": "The UN's weather agency says 2026 is on track to be among the four warmest years on record.",
+   "blanks": [
+    {
+     "index": 2,
+     "answer": "weather",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 3,
+     "answer": "agency",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "on",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 8,
+     "answer": "track",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 9,
+     "answer": "to",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "be",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 11,
+     "answer": "among",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 14,
+     "answer": "warmest",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 17,
+     "answer": "record",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'on track to be' sounds like on-TRAK-tuh-bee. 2026 is twenty twenty-six.",
+   "audio": "C014_D02.mp3"
+  },
+  {
+   "id": "D3",
+   "text": "So what does El Niño mean for your weather, and your morning coffee?",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "what",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 2,
+     "answer": "does",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 5,
+     "answer": "mean",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 6,
+     "answer": "for",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 7,
+     "answer": "your",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 8,
+     "answer": "weather",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 10,
+     "answer": "your",
+     "type": "linking",
+     "inVideo": false
+    },
+    {
+     "index": 11,
+     "answer": "morning",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 12,
+     "answer": "coffee",
+     "type": "vocab",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'what does El Niño mean' sounds like wuh-duz-el-NEEN-yo-meen.",
+   "audio": "C014_D03.mp3"
+  },
+  {
+   "id": "D4",
+   "text": "For months now, the ocean's surface in the central and eastern tropical Pacific has been running far warmer than normal.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "months",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 2,
+     "answer": "now",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 4,
+     "answer": "ocean's",
+     "type": "contraction",
+     "inVideo": false
+    },
+    {
+     "index": 5,
+     "answer": "surface",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 8,
+     "answer": "central",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "eastern",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 13,
+     "answer": "has",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 14,
+     "answer": "been",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 15,
+     "answer": "running",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 17,
+     "answer": "warmer",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 19,
+     "answer": "normal",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'has been running' shrinks: z-bin-RUN-ing. 'far warmer' keeps both r sounds soft.",
+   "audio": "C014_D04.mp3"
+  },
+  {
+   "id": "D5",
+   "text": "Experts say El Niño doesn't add new heat — it lets out heat that's been stored up in the ocean.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "say",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 4,
+     "answer": "doesn't",
+     "type": "contraction",
+     "inVideo": true
+    },
+    {
+     "index": 5,
+     "answer": "add",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 7,
+     "answer": "heat",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "lets",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "out",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 12,
+     "answer": "heat",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 13,
+     "answer": "that's",
+     "type": "contraction",
+     "inVideo": true
+    },
+    {
+     "index": 14,
+     "answer": "been",
+     "type": "linking",
+     "inVideo": false
+    },
+    {
+     "index": 15,
+     "answer": "stored",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 16,
+     "answer": "up",
+     "type": "linking",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'lets out heat' links: let-SOW-teet. 'that's been stored up' sounds like thats-bin-STOR-dup.",
+   "audio": "C014_D05.mp3"
+  },
+  {
+   "id": "D6",
+   "text": "As the warm water moves east, rain and wind patterns change too: some places dry out, while others get soaked.",
+   "blanks": [
+    {
+     "index": 2,
+     "answer": "warm",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 3,
+     "answer": "water",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 4,
+     "answer": "moves",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 5,
+     "answer": "east",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 8,
+     "answer": "wind",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 9,
+     "answer": "patterns",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 14,
+     "answer": "dry",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 15,
+     "answer": "out",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 17,
+     "answer": "others",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 18,
+     "answer": "get",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 19,
+     "answer": "soaked",
+     "type": "linking",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'dry out' links: dry-YOUT. 'get soaked' sounds like ged-SOAKT.",
+   "audio": "C014_D06.mp3"
+  },
+  {
+   "id": "D7",
+   "text": "In El Niño years, India's monsoon tends to weaken, and parts of Southeast Asia can face drought.",
+   "blanks": [
+    {
+     "index": 3,
+     "answer": "years",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 5,
+     "answer": "monsoon",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 6,
+     "answer": "tends",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "to",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 8,
+     "answer": "weaken",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "parts",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 14,
+     "answer": "can",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 15,
+     "answer": "face",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 16,
+     "answer": "drought",
+     "type": "vocab",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'tends to weaken' sounds like ten-tuh-WEE-kun.",
+   "audio": "C014_D07.mp3"
+  },
+  {
+   "id": "D8",
+   "text": "And in South America, El Niño often brings heavy rain to southern Brazil and drier weather to the north.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "in",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 6,
+     "answer": "often",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "brings",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 8,
+     "answer": "heavy",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 9,
+     "answer": "rain",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "southern",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 14,
+     "answer": "drier",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 15,
+     "answer": "weather",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 18,
+     "answer": "north",
+     "type": "vocab",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'brings heavy rain' is read quite clearly; 'drier weather' has two soft r sounds.",
+   "audio": "C014_D08.mp3"
+  },
+  {
+   "id": "D9",
+   "text": "For now, the news is good: American officials estimate Brazil, the world's biggest grower, just brought in a record crop.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "now",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 5,
+     "answer": "good",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 7,
+     "answer": "officials",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 8,
+     "answer": "estimate",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 12,
+     "answer": "biggest",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 13,
+     "answer": "grower",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 14,
+     "answer": "just",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 15,
+     "answer": "brought",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 16,
+     "answer": "in",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 17,
+     "answer": "a",
+     "type": "linking",
+     "inVideo": false
+    },
+    {
+     "index": 18,
+     "answer": "record",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 19,
+     "answer": "crop",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'brought in a record crop' runs together: braw-din-uh-REK-erd-crop.",
+   "audio": "C014_D09.mp3"
+  },
+  {
+   "id": "D10",
+   "text": "But next season is an off year, when Brazil's arabica trees naturally produce less.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "next",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 2,
+     "answer": "season",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 3,
+     "answer": "is",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 4,
+     "answer": "an",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 5,
+     "answer": "off",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 6,
+     "answer": "year",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "trees",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 12,
+     "answer": "produce",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 13,
+     "answer": "less",
+     "type": "vocab",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'is an off year' links: iz-uh-NOFF-year.",
+   "audio": "C014_D10.mp3"
+  },
+  {
+   "id": "D11",
+   "text": "In Brazil and Vietnam, growers and officials worry that heat and dry spells could still hit next year's harvest.",
+   "blanks": [
+    {
+     "index": 4,
+     "answer": "growers",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 6,
+     "answer": "officials",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 7,
+     "answer": "worry",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 8,
+     "answer": "that",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 9,
+     "answer": "heat",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 11,
+     "answer": "dry",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 12,
+     "answer": "spells",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 13,
+     "answer": "could",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 14,
+     "answer": "still",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 15,
+     "answer": "hit",
+     "type": "vocab",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'dry spells could still hit' — spells and could join: dry-SPELLZ-kud.",
+   "audio": "C014_D11.mp3"
+  },
+  {
+   "id": "D12",
+   "text": "So, could your coffee cost more? It's possible, but the real test won't come until the 2027 harvest.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "could",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 2,
+     "answer": "your",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 3,
+     "answer": "coffee",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 5,
+     "answer": "more",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 6,
+     "answer": "It's",
+     "type": "contraction",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "possible",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 11,
+     "answer": "test",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 12,
+     "answer": "won't",
+     "type": "contraction",
+     "inVideo": true
+    },
+    {
+     "index": 13,
+     "answer": "come",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 14,
+     "answer": "until",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 17,
+     "answer": "harvest",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'could your' sounds like kuh-jer. The T in won't almost disappears: wohn-kuh-mun-TIL.",
+   "audio": "C014_D12.mp3"
+  }
+ ],
+ "vocab": [
+  {
+   "term": "be set to",
+   "meaning": "to be planned or expected to happen soon",
+   "example": "The new bridge is set to open next spring."
+  },
+  {
+   "term": "on record",
+   "meaning": "since people started measuring and keeping notes",
+   "example": "It was the windiest day on record in our town."
+  },
+  {
+   "term": "on track to",
+   "meaning": "moving in a way that will likely reach a result",
+   "example": "She's on track to finish the course early."
+  },
+  {
+   "term": "run warmer than normal",
+   "meaning": "to stay at a higher temperature than usual for a time",
+   "example": "The lake has been running warmer than normal all summer."
+  },
+  {
+   "term": "let out (heat)",
+   "meaning": "to release something that was kept inside",
+   "example": "Open the oven door to let out the steam."
+  },
+  {
+   "term": "dry out / get soaked",
+   "meaning": "to lose all water / to become completely wet",
+   "example": "The towels dried out in the sun, but we got soaked on the walk home."
+  },
+  {
+   "term": "tend to",
+   "meaning": "to usually do or be something",
+   "example": "Prices tend to rise before the holidays."
+  },
+  {
+   "term": "drought",
+   "meaning": "a long time with too little rain",
+   "example": "The drought left the river half empty."
+  },
+  {
+   "term": "bring in a record crop",
+   "meaning": "to gather the biggest harvest ever",
+   "example": "The village brought in a record crop of rice."
+  },
+  {
+   "term": "off year",
+   "meaning": "a year that goes less well than usual; for trees, a year with less fruit",
+   "example": "Our apple tree had an off year, so we made less jam."
+  },
+  {
+   "term": "dry spell",
+   "meaning": "a period with little or no rain",
+   "example": "After a long dry spell, the grass finally turned green."
+  },
+  {
+   "term": "hit (a harvest)",
+   "meaning": "to damage or hurt something",
+   "example": "Late frost could hit the cherry harvest."
+  },
+  {
+   "term": "the real test",
+   "meaning": "the moment that shows the true result",
+   "example": "The real test will be the final exam."
+  }
+ ],
+ "moreFromEmily": [
+  {
+   "kind": "linking",
+   "phrase": "could your coffee cost more?",
+   "soundsLike": "kuh-jer-COF-fee",
+   "sentence": "D12",
+   "note": "A question head: could and your melt together. In this news, it's read quite clearly."
+  },
+  {
+   "kind": "linking",
+   "phrase": "has been running far warmer",
+   "soundsLike": "z-bin-RUN-ing",
+   "sentence": "D4",
+   "note": "Has almost disappears, and been becomes a short 'bin'."
+  },
+  {
+   "kind": "linking",
+   "phrase": "it's set to peak around",
+   "soundsLike": "its-SET-tuh-peek",
+   "sentence": "D1",
+   "note": "To shrinks to 'tuh'. In this news, it's read quite clearly."
+  },
+  {
+   "kind": "linking",
+   "phrase": "what does El Niño mean",
+   "soundsLike": "wuh-duz-el-NEEN-yo",
+   "sentence": "D3",
+   "note": "A question head: what does runs together."
+  },
+  {
+   "kind": "word",
+   "word": "let out",
+   "stress": "let OUT",
+   "meaning": "to release something that was kept inside",
+   "example": "The kettle lets out a cloud of steam.",
+   "sentence": "D5"
+  },
+  {
+   "kind": "word",
+   "word": "hit (a harvest)",
+   "stress": "HIT",
+   "meaning": "to damage or hurt something",
+   "example": "Heavy rain could hit the strawberry harvest.",
+   "sentence": "D11"
+  }
+ ]
+}
