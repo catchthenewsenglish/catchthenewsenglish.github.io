@@ -1,0 +1,810 @@
+{
+ "code": "CTNE 015",
+ "episode": 15,
+ "newsDate": "2026-11-18",
+ "publishDate": "2026-12-02",
+ "title": "Word of the Year: Human",
+ "field": "Society & Life",
+ "reporter": "Sofia Park",
+ "youtubeId": "LeH5NKZkuBA",
+ "thumbnail": "C015_thumb.jpg",
+ "worksheetUrl": "",
+ "sentences": [
+  {
+   "id": "D1",
+   "text": "Every year, dictionaries pick a word that sums up the year, and this year's pick is one you already know.",
+   "blanks": [
+    {
+     "index": 2,
+     "answer": "dictionaries",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 3,
+     "answer": "pick",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 5,
+     "answer": "word",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "sums",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 8,
+     "answer": "up",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 9,
+     "answer": "the",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 18,
+     "answer": "already",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 19,
+     "answer": "know",
+     "type": "vocab",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'sums up the year' links: sum-ZUP-thuh-year.",
+   "audio": "C015_D01.mp3"
+  },
+  {
+   "id": "D2",
+   "text": "Cambridge Dictionary has named \"human\" its Word of the Year, though the word's been around for centuries.",
+   "blanks": [
+    {
+     "index": 3,
+     "answer": "named",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 5,
+     "answer": "its",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 10,
+     "answer": "though",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "the",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 12,
+     "answer": "word's",
+     "type": "contraction",
+     "inVideo": true
+    },
+    {
+     "index": 13,
+     "answer": "been",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 14,
+     "answer": "around",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 16,
+     "answer": "centuries",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'the word's been around' runs together: the-WORDZ-bin-uh-ROUND.",
+   "audio": "C015_D02.mp3"
+  },
+  {
+   "id": "D3",
+   "text": "So why did a simple word win in the age of AI?",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "why",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 2,
+     "answer": "did",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 3,
+     "answer": "a",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 4,
+     "answer": "simple",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 6,
+     "answer": "win",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "in",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 8,
+     "answer": "the",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 9,
+     "answer": "age",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "A question head: 'why did a' shrinks to why-di-duh.",
+   "audio": "C015_D03.mp3"
+  },
+  {
+   "id": "D4",
+   "text": "Cambridge says 2026 was a year when AI blurred the line between people and machines.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "says",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 6,
+     "answer": "when",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 8,
+     "answer": "blurred",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 9,
+     "answer": "the",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "line",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "between",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 13,
+     "answer": "and",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 14,
+     "answer": "machines",
+     "type": "vocab",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "2026 is twenty twenty-six. 'blurred the line' sounds like blurd-thuh-LINE.",
+   "audio": "C015_D04.mp3"
+  },
+  {
+   "id": "D5",
+   "text": "As AI tools got better, many people found themselves asking a big question: what does it mean to be human?",
+   "blanks": [
+    {
+     "index": 3,
+     "answer": "got",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 4,
+     "answer": "better",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 7,
+     "answer": "found",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 8,
+     "answer": "themselves",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 9,
+     "answer": "asking",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 13,
+     "answer": "what",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 14,
+     "answer": "does",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 15,
+     "answer": "it",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 17,
+     "answer": "to",
+     "type": "function",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'what does it mean' sounds like wuh-duz-it-MEAN.",
+   "audio": "C015_D05.mp3"
+  },
+  {
+   "id": "D6",
+   "text": "The dictionary also saw more people using terms like \"human-made\" to tell work by people apart from work by AI.",
+   "blanks": [
+    {
+     "index": 3,
+     "answer": "saw",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 6,
+     "answer": "using",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "terms",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 10,
+     "answer": "to",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "tell",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 12,
+     "answer": "work",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 13,
+     "answer": "by",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 15,
+     "answer": "apart",
+     "type": "linking",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'tell work by people apart' — listen for apart at the end of the idea.",
+   "audio": "C015_D06.mp3"
+  },
+  {
+   "id": "D7",
+   "text": "One writers' group even offers a label to show a book was written by a person, not a machine.",
+   "blanks": [
+    {
+     "index": 3,
+     "answer": "even",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 4,
+     "answer": "offers",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 6,
+     "answer": "label",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "to",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 8,
+     "answer": "show",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 12,
+     "answer": "written",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 13,
+     "answer": "by",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 18,
+     "answer": "machine",
+     "type": "vocab",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'even offers a label' links: ee-vuh-NOF-ferz-uh-LAY-bul.",
+   "audio": "C015_D07.mp3"
+  },
+  {
+   "id": "D8",
+   "text": "One finalist, \"analogue,\" describes offline activities and things, like knitting, paper books and vinyl records.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "finalist",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 3,
+     "answer": "describes",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 4,
+     "answer": "offline",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 5,
+     "answer": "activities",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 6,
+     "answer": "and",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "things",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 9,
+     "answer": "knitting",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 13,
+     "answer": "vinyl",
+     "type": "vocab",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'activities and things' — and becomes a short 'n'.",
+   "audio": "C015_D08.mp3"
+  },
+  {
+   "id": "D9",
+   "text": "Another finalist was \"agent,\" as in AI systems that can make decisions and get things done on their own.",
+   "blanks": [
+    {
+     "index": 4,
+     "answer": "as",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "make",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "decisions",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 12,
+     "answer": "and",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 13,
+     "answer": "get",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 15,
+     "answer": "done",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 17,
+     "answer": "their",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 18,
+     "answer": "own",
+     "type": "linking",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'done on their own' links: duh-non-thair-OWN.",
+   "audio": "C015_D09.mp3"
+  },
+  {
+   "id": "D10",
+   "text": "The dictionary's keeping an eye on \"weather whiplash,\" when the weather flips fast, like from very dry to very wet.",
+   "blanks": [
+    {
+     "index": 2,
+     "answer": "keeping",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 3,
+     "answer": "an",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 4,
+     "answer": "eye",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 5,
+     "answer": "on",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 8,
+     "answer": "when",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "flips",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 12,
+     "answer": "fast",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 16,
+     "answer": "dry",
+     "type": "vocab",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'keeping an eye on' runs together: kee-pin-uh-NYE-on. 'the weather flips fast': flip-SFAST.",
+   "audio": "C015_D10.mp3"
+  },
+  {
+   "id": "D11",
+   "text": "There's also \"FOBO,\" the fear of becoming obsolete — in other words, no longer needed at work because of AI.",
+   "blanks": [
+    {
+     "index": 4,
+     "answer": "fear",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 6,
+     "answer": "becoming",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "obsolete",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "other",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "words",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 12,
+     "answer": "no",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 13,
+     "answer": "longer",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 14,
+     "answer": "needed",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "FOBO is fear of becoming obsolete. 'in other words' links: in-NUH-ther-WORDZ.",
+   "audio": "C015_D11.mp3"
+  },
+  {
+   "id": "D12",
+   "text": "So why \"human\"? Perhaps because the more machines can do, the more we notice what only people can.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "why",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 4,
+     "answer": "because",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 5,
+     "answer": "the",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 6,
+     "answer": "more",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 9,
+     "answer": "do",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "more",
+     "type": "linking",
+     "inVideo": false
+    },
+    {
+     "index": 12,
+     "answer": "we",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 13,
+     "answer": "notice",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'the more machines can do, the more we notice' — the comparison repeats 'the more'.",
+   "audio": "C015_D12.mp3"
+  }
+ ],
+ "vocab": [
+  {
+   "term": "sum up",
+   "meaning": "to say the main point in a short way",
+   "example": "Can you sum up the movie in one sentence?"
+  },
+  {
+   "term": "be around (for centuries)",
+   "meaning": "to have existed or been used for a long time",
+   "example": "That old bakery has been around since my grandmother was young."
+  },
+  {
+   "term": "in the age of",
+   "meaning": "in a time when something is very important or common",
+   "example": "In the age of phones, few people remember phone numbers."
+  },
+  {
+   "term": "blur the line between",
+   "meaning": "to make it hard to see the difference between two things",
+   "example": "Some ads blur the line between news and selling."
+  },
+  {
+   "term": "find yourself doing",
+   "meaning": "to start doing something without planning to",
+   "example": "I found myself humming the song all day."
+  },
+  {
+   "term": "finalist",
+   "meaning": "one of the last few people or things left in a contest",
+   "example": "Three finalists will meet on stage tonight."
+  },
+  {
+   "term": "offline",
+   "meaning": "without using the internet",
+   "example": "On weekends, I like to spend a few hours offline."
+  },
+  {
+   "term": "get things done",
+   "meaning": "to finish the work you need to do",
+   "example": "I get things done faster in the morning."
+  },
+  {
+   "term": "on your own",
+   "meaning": "alone, without help from others",
+   "example": "She fixed the bike on her own."
+  },
+  {
+   "term": "keep an eye on",
+   "meaning": "to watch something carefully over time",
+   "example": "Please keep an eye on the soup while I take this call."
+  },
+  {
+   "term": "flip",
+   "meaning": "to change suddenly to the opposite",
+   "example": "His mood can flip in a second."
+  },
+  {
+   "term": "obsolete",
+   "meaning": "old and no longer needed or used",
+   "example": "Paper maps are not obsolete for hikers."
+  },
+  {
+   "term": "in other words",
+   "meaning": "used before saying the same thing in an easier way",
+   "example": "The shop is closed on Mondays. In other words, come back Tuesday."
+  },
+  {
+   "term": "the more ..., the more ...",
+   "meaning": "used to show that two things grow together",
+   "example": "The more you practice, the more you'll catch."
+  }
+ ],
+ "moreFromEmily": [
+  {
+   "kind": "linking",
+   "phrase": "sums up the year",
+   "soundsLike": "sum-ZUP-thuh-year",
+   "sentence": "D1",
+   "note": "Sums and up join, and the becomes a soft 'thuh'."
+  },
+  {
+   "kind": "linking",
+   "phrase": "why did a simple word",
+   "soundsLike": "why-di-duh-SIM-pul",
+   "sentence": "D3",
+   "note": "A question head: did and a melt together."
+  },
+  {
+   "kind": "linking",
+   "phrase": "what does it mean to be human",
+   "soundsLike": "wuh-duz-it-MEAN-tuh",
+   "sentence": "D5",
+   "note": "The t in what almost disappears. In this news, it's read quite clearly."
+  },
+  {
+   "kind": "linking",
+   "phrase": "get things done on their own",
+   "soundsLike": "get-things-DUH-non-thair-OWN",
+   "sentence": "D9",
+   "note": "Done links into on, and their own becomes one smooth sound."
+  },
+  {
+   "kind": "word",
+   "word": "keep an eye on",
+   "stress": "keep an EYE on",
+   "meaning": "to watch something carefully over time",
+   "example": "Parents keep an eye on their kids at the pool.",
+   "sentence": "D10"
+  },
+  {
+   "kind": "word",
+   "word": "find yourself doing",
+   "stress": "FIND yourself",
+   "meaning": "to start doing something without planning to",
+   "example": "We found ourselves talking until midnight.",
+   "sentence": "D5"
+  }
+ ]
+}
