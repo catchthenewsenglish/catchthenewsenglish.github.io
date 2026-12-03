@@ -1,0 +1,920 @@
+{
+ "code": "CTNE 016",
+ "episode": 16,
+ "newsDate": "2026-12-01",
+ "publishDate": "2026-12-04",
+ "title": "A Farewell to Warren Buffett",
+ "field": "Economy & Business",
+ "reporter": "David Chen",
+ "youtubeId": "DMzxNDpEAE4",
+ "thumbnail": "C016_thumb.jpg",
+ "worksheetUrl": "",
+ "sentences": [
+  {
+   "id": "D1",
+   "text": "The investor known as the Oracle of Omaha passed away on Tuesday at 96.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "investor",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 2,
+     "answer": "known",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 3,
+     "answer": "as",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 8,
+     "answer": "passed",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 9,
+     "answer": "away",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "on",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 12,
+     "answer": "at",
+     "type": "function",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "96 is ninety-six. 'passed away on' flows together: PASSD-uh-WAY-on.",
+   "audio": "C016_D01.mp3"
+  },
+  {
+   "id": "D2",
+   "text": "He turned Berkshire Hathaway, once a struggling textile maker, into a company worth about a trillion dollars.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "turned",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 4,
+     "answer": "once",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 5,
+     "answer": "a",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 6,
+     "answer": "struggling",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "textile",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 9,
+     "answer": "into",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "company",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 12,
+     "answer": "worth",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 13,
+     "answer": "about",
+     "type": "function",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "Berkshire Hathaway is a company name. 'once a struggling' links: WUN-suh-STRUG-ling.",
+   "audio": "C016_D02.mp3"
+  },
+  {
+   "id": "D3",
+   "text": "Yet he's just as well known for how simply he lived, and how much he gave away.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "he's",
+     "type": "contraction",
+     "inVideo": true
+    },
+    {
+     "index": 2,
+     "answer": "just",
+     "type": "linking",
+     "inVideo": false
+    },
+    {
+     "index": 3,
+     "answer": "as",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 5,
+     "answer": "known",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 6,
+     "answer": "for",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 8,
+     "answer": "simply",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "lived",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 13,
+     "answer": "much",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 15,
+     "answer": "gave",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 16,
+     "answer": "away",
+     "type": "vocab",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'he's just as well known' runs together: heez-JUS-tuz-well-NOWN.",
+   "audio": "C016_D03.mp3"
+  },
+  {
+   "id": "D4",
+   "text": "Buffett was born here in Omaha in 1930, and he spent most of his long life in this city.",
+   "blanks": [
+    {
+     "index": 2,
+     "answer": "born",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 3,
+     "answer": "here",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 10,
+     "answer": "spent",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "most",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 12,
+     "answer": "of",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 13,
+     "answer": "his",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 14,
+     "answer": "long",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 15,
+     "answer": "life",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 18,
+     "answer": "city",
+     "type": "vocab",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "1930 is nineteen thirty. 'spent most of his' sounds like spent-MOS-tuv-iz.",
+   "audio": "C016_D04.mp3"
+  },
+  {
+   "id": "D5",
+   "text": "Over time, he used his company to buy whole businesses, from insurance firms to a railroad.",
+   "blanks": [
+    {
+     "index": 0,
+     "answer": "Over",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 1,
+     "answer": "time",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 3,
+     "answer": "used",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 4,
+     "answer": "his",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 5,
+     "answer": "company",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 6,
+     "answer": "to",
+     "type": "linking",
+     "inVideo": false
+    },
+    {
+     "index": 7,
+     "answer": "buy",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 8,
+     "answer": "whole",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "insurance",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 15,
+     "answer": "railroad",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'used his company to' links: YOOZ-diz-COM-puh-nee-tuh.",
+   "audio": "C016_D05.mp3"
+  },
+  {
+   "id": "D6",
+   "text": "He often said that he liked to buy good companies and hold on to them for the long haul.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "often",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 3,
+     "answer": "that",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 5,
+     "answer": "liked",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 11,
+     "answer": "hold",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 12,
+     "answer": "on",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 13,
+     "answer": "to",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 14,
+     "answer": "them",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 15,
+     "answer": "for",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 16,
+     "answer": "the",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 17,
+     "answer": "long",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 18,
+     "answer": "haul",
+     "type": "vocab",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'hold on to them' becomes hol-DON-tuh-them.",
+   "audio": "C016_D06.mp3"
+  },
+  {
+   "id": "D7",
+   "text": "His successor as chief executive paid tribute, calling him the greatest investor in history.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "successor",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 2,
+     "answer": "as",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 5,
+     "answer": "paid",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 6,
+     "answer": "tribute",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "calling",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 8,
+     "answer": "him",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "greatest",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 12,
+     "answer": "in",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 13,
+     "answer": "history",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'paid tribute, calling him' — the t in tribute is clear, and calling him sounds like CALL-ing-im.",
+   "audio": "C016_D07.mp3"
+  },
+  {
+   "id": "D8",
+   "text": "He bought his house in the late 1950s, and he stayed put for decades, even as his fortune grew.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "bought",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 4,
+     "answer": "in",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 5,
+     "answer": "the",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 10,
+     "answer": "stayed",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "put",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 12,
+     "answer": "for",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 13,
+     "answer": "decades",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 14,
+     "answer": "even",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 15,
+     "answer": "as",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 17,
+     "answer": "fortune",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 18,
+     "answer": "grew",
+     "type": "vocab",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "1950s is nineteen-fifties. 'stayed put for' links: stayd-PUT-fer.",
+   "audio": "C016_D08.mp3"
+  },
+  {
+   "id": "D9",
+   "text": "Years ago, he made a promise to give away almost all of his wealth.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "ago",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 3,
+     "answer": "made",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 4,
+     "answer": "a",
+     "type": "linking",
+     "inVideo": false
+    },
+    {
+     "index": 5,
+     "answer": "promise",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 6,
+     "answer": "to",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 7,
+     "answer": "give",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 8,
+     "answer": "away",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 9,
+     "answer": "almost",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "all",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "of",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 13,
+     "answer": "wealth",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'made a promise to give away almost all of' — a long chain: may-duh-PROM-is-tuh-give-uh-WAY.",
+   "audio": "C016_D09.mp3"
+  },
+  {
+   "id": "D10",
+   "text": "Just last month, he handed billions of dollars' worth of shares to charities run by his children.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "last",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 2,
+     "answer": "month",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 4,
+     "answer": "handed",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "dollars'",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 8,
+     "answer": "worth",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 9,
+     "answer": "of",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "shares",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 12,
+     "answer": "charities",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 13,
+     "answer": "run",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 14,
+     "answer": "by",
+     "type": "function",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'dollars' worth of' sounds like DOL-lerz-WUR-thuv.",
+   "audio": "C016_D10.mp3"
+  },
+  {
+   "id": "D11",
+   "text": "The company plans to honor him at its next annual meeting, which drew crowds to hear him for years.",
+   "blanks": [
+    {
+     "index": 2,
+     "answer": "plans",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 3,
+     "answer": "to",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 4,
+     "answer": "honor",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 5,
+     "answer": "him",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 6,
+     "answer": "at",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 9,
+     "answer": "annual",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 12,
+     "answer": "drew",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 13,
+     "answer": "crowds",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 14,
+     "answer": "to",
+     "type": "linking",
+     "inVideo": false
+    },
+    {
+     "index": 15,
+     "answer": "hear",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'plans to honor him' links: plans-tuh-ON-er-im.",
+   "audio": "C016_D11.mp3"
+  },
+  {
+   "id": "D12",
+   "text": "In the long run, people may remember how he lived as much as what he earned.",
+   "blanks": [
+    {
+     "index": 0,
+     "answer": "In",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 1,
+     "answer": "the",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 2,
+     "answer": "long",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 3,
+     "answer": "run",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 5,
+     "answer": "may",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 6,
+     "answer": "remember",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 9,
+     "answer": "lived",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 11,
+     "answer": "much",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 15,
+     "answer": "earned",
+     "type": "vocab",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'In the long run' flows as one idea: in-thuh-LONG-run.",
+   "audio": "C016_D12.mp3"
+  }
+ ],
+ "vocab": [
+  {
+   "term": "pass away",
+   "meaning": "a kind, gentle way to say that someone died",
+   "example": "Her grandfather passed away peacefully last spring."
+  },
+  {
+   "term": "known as",
+   "meaning": "called by a special name",
+   "example": "The city is known as the Windy City."
+  },
+  {
+   "term": "just as well known for",
+   "meaning": "famous for one thing as much as for another",
+   "example": "The café is just as well known for its music as for its coffee."
+  },
+  {
+   "term": "give away",
+   "meaning": "to give something to others for free",
+   "example": "She gave away all her old books to the library."
+  },
+  {
+   "term": "hold on to",
+   "meaning": "to keep something and not let it go",
+   "example": "Hold on to your ticket until the end of the show."
+  },
+  {
+   "term": "for the long haul",
+   "meaning": "for a long time, not just a short time",
+   "example": "We moved here for the long haul."
+  },
+  {
+   "term": "pay tribute",
+   "meaning": "to say kind words about someone and show respect",
+   "example": "The team paid tribute to their old coach."
+  },
+  {
+   "term": "stay put",
+   "meaning": "to stay where you are and not move",
+   "example": "The storm is coming, so stay put tonight."
+  },
+  {
+   "term": "even as",
+   "meaning": "while something else is happening",
+   "example": "He kept smiling, even as the rain got heavier."
+  },
+  {
+   "term": "make a promise",
+   "meaning": "to say you will surely do something",
+   "example": "I made a promise to call my mom every Sunday."
+  },
+  {
+   "term": "(dollars') worth of",
+   "meaning": "an amount that costs that much money",
+   "example": "She bought ten dollars' worth of fruit."
+  },
+  {
+   "term": "draw crowds",
+   "meaning": "to pull in lots of people",
+   "example": "The night market draws crowds every weekend."
+  },
+  {
+   "term": "in the long run",
+   "meaning": "after a long time; in the end",
+   "example": "Saving a little each month helps in the long run."
+  }
+ ],
+ "moreFromEmily": [
+  {
+   "kind": "linking",
+   "phrase": "he's just as well known",
+   "soundsLike": "heez-JUS-tuz-well-NOWN",
+   "sentence": "D3",
+   "note": "Just and as melt together, and the t almost disappears."
+  },
+  {
+   "kind": "linking",
+   "phrase": "hold on to them",
+   "soundsLike": "hol-DON-tuh-them",
+   "sentence": "D6",
+   "note": "The d in hold jumps onto on."
+  },
+  {
+   "kind": "linking",
+   "phrase": "give away almost all of",
+   "soundsLike": "give-uh-WAY-ALL-most-ALL-uv",
+   "sentence": "D9",
+   "note": "A long chain of small words. Of becomes a tiny 'uv'."
+  },
+  {
+   "kind": "word",
+   "word": "in the long run",
+   "stress": "in the LONG RUN",
+   "meaning": "after a long time; in the end",
+   "example": "Good habits pay off in the long run.",
+   "sentence": "D12"
+  },
+  {
+   "kind": "word",
+   "word": "even as",
+   "stress": "EE-vun as",
+   "meaning": "while something else is happening",
+   "example": "She stayed calm, even as the crowd got louder.",
+   "sentence": "D8"
+  },
+  {
+   "kind": "word",
+   "word": "just as well known for",
+   "stress": "just as WELL KNOWN for",
+   "meaning": "famous for one thing as much as for another",
+   "example": "The town is just as well known for its lake as for its cheese.",
+   "sentence": "D3"
+  }
+ ]
+}
