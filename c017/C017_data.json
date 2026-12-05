@@ -1,0 +1,841 @@
+{
+ "code": "CTNE 017",
+ "episode": 17,
+ "newsDate": "2026-12-01",
+ "publishDate": "2026-12-07",
+ "title": "Shopping? Ask the AI",
+ "field": "Science & Tech",
+ "reporter": "Sarah Jenkins",
+ "youtubeId": "96tpIBnyUXM",
+ "thumbnail": "C017_thumb.jpg",
+ "worksheetUrl": "",
+ "sentences": [
+  {
+   "id": "D1",
+   "text": "Cyber Monday, when U.S. online stores slash prices after Thanksgiving, set a new spending record this year.",
+   "blanks": [
+    {
+     "index": 2,
+     "answer": "when",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 6,
+     "answer": "slash",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "prices",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "set",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "a",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 12,
+     "answer": "new",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 13,
+     "answer": "spending",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 14,
+     "answer": "record",
+     "type": "vocab",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'slash prices' is two strong words — both are stressed: SLASH PRICES. 'set a new' links: SET-uh-NEW.",
+   "audio": "C017_D01.mp3"
+  },
+  {
+   "id": "D2",
+   "text": "Shoppers spent 15.6 billion dollars online, up almost 10 percent from last year, and visits from AI tools jumped too.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "spent",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 2,
+     "answer": "15.6",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 3,
+     "answer": "billion",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "from",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "last",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 12,
+     "answer": "year",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 14,
+     "answer": "visits",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 15,
+     "answer": "from",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 18,
+     "answer": "jumped",
+     "type": "vocab",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "15.6 is said 'fifteen point six'. 'from last year' runs together: frum-LAS-cheer.",
+   "audio": "C017_D02.mp3"
+  },
+  {
+   "id": "D3",
+   "text": "But the bigger story may be how people chose what to buy.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "the",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 2,
+     "answer": "bigger",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 3,
+     "answer": "story",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 4,
+     "answer": "may",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 7,
+     "answer": "people",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 8,
+     "answer": "chose",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 9,
+     "answer": "what",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "to",
+     "type": "linking",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'chose what to buy' — the t in what turns soft: CHOZE-wuh-ruh-BUY.",
+   "audio": "C017_D03.mp3"
+  },
+  {
+   "id": "D4",
+   "text": "Some shoppers now skip the search box and ask a chatbot what they should buy.",
+   "blanks": [
+    {
+     "index": 2,
+     "answer": "now",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 3,
+     "answer": "skip",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 4,
+     "answer": "the",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "and",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 8,
+     "answer": "ask",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 9,
+     "answer": "a",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "chatbot",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 11,
+     "answer": "what",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 12,
+     "answer": "they",
+     "type": "linking",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'and ask a chatbot' — and shrinks to n: n-ASK-uh-CHAT-bot.",
+   "audio": "C017_D04.mp3"
+  },
+  {
+   "id": "D5",
+   "text": "Then they click on a link in the answer and end up on a store's website.",
+   "blanks": [
+    {
+     "index": 2,
+     "answer": "click",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 3,
+     "answer": "on",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 4,
+     "answer": "a",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 5,
+     "answer": "link",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 10,
+     "answer": "end",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "up",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 12,
+     "answer": "on",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 13,
+     "answer": "a",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 15,
+     "answer": "website",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'click on a' and 'end up on a' both flow as one: CLICK-uh-nuh, en-duh-PON-uh.",
+   "audio": "C017_D05.mp3"
+  },
+  {
+   "id": "D6",
+   "text": "That kind of visit, which the software company Adobe calls AI traffic, jumped 91 percent from last year's Cyber Monday.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "kind",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 2,
+     "answer": "of",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 3,
+     "answer": "visit",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 9,
+     "answer": "calls",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "traffic",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 12,
+     "answer": "jumped",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 15,
+     "answer": "from",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 16,
+     "answer": "last",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 17,
+     "answer": "year's",
+     "type": "linking",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "91 is said 'ninety-one'. 'kind of' becomes KIND-uv.",
+   "audio": "C017_D06.mp3"
+  },
+  {
+   "id": "D7",
+   "text": "Adobe says shoppers used AI to hunt for the best deals, track down specific items and get recommendations.",
+   "blanks": [
+    {
+     "index": 5,
+     "answer": "to",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 6,
+     "answer": "hunt",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "for",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 9,
+     "answer": "best",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 10,
+     "answer": "deals",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "track",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 12,
+     "answer": "down",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 13,
+     "answer": "specific",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'hunt for the' — the t in hunt almost disappears: HUN-fer-thuh. 'track down' stresses DOWN.",
+   "audio": "C017_D07.mp3"
+  },
+  {
+   "id": "D8",
+   "text": "Comparing prices store by store takes real legwork, and some people would rather hand that job to a bot.",
+   "blanks": [
+    {
+     "index": 5,
+     "answer": "takes",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 7,
+     "answer": "legwork",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "would",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 12,
+     "answer": "rather",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 13,
+     "answer": "hand",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 14,
+     "answer": "that",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 15,
+     "answer": "job",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 16,
+     "answer": "to",
+     "type": "linking",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'would rather' sounds like wud-RA-ther. 'hand that job to a' links: HAN-that-JOB-tuh-uh.",
+   "audio": "C017_D08.mp3"
+  },
+  {
+   "id": "D9",
+   "text": "Visitors who arrived from AI were also more likely to buy than visitors from social media, email or search ads.",
+   "blanks": [
+    {
+     "index": 2,
+     "answer": "arrived",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 3,
+     "answer": "from",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 6,
+     "answer": "also",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 7,
+     "answer": "more",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 8,
+     "answer": "likely",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 9,
+     "answer": "to",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "than",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 19,
+     "answer": "ads",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'arrived from' and 'more likely to' run together: uh-RYVD-frum, more-LIKE-lee-tuh.",
+   "audio": "C017_D09.mp3"
+  },
+  {
+   "id": "D10",
+   "text": "They also stayed on store sites longer and were less likely to leave right away.",
+   "blanks": [
+    {
+     "index": 2,
+     "answer": "stayed",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 3,
+     "answer": "on",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 6,
+     "answer": "longer",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 8,
+     "answer": "were",
+     "type": "linking",
+     "inVideo": false
+    },
+    {
+     "index": 9,
+     "answer": "less",
+     "type": "linking",
+     "inVideo": false
+    },
+    {
+     "index": 10,
+     "answer": "likely",
+     "type": "linking",
+     "inVideo": false
+    },
+    {
+     "index": 12,
+     "answer": "leave",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 13,
+     "answer": "right",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 14,
+     "answer": "away",
+     "type": "linking",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'stayed on' links: STAY-don. 'right away' — the t turns soft: RY-duh-WAY.",
+   "audio": "C017_D10.mp3"
+  },
+  {
+   "id": "D11",
+   "text": "That doesn't mean AI made them buy. People who ask AI may already know what they want.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "doesn't",
+     "type": "contraction",
+     "inVideo": true
+    },
+    {
+     "index": 2,
+     "answer": "mean",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 4,
+     "answer": "made",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 5,
+     "answer": "them",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 12,
+     "answer": "already",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 13,
+     "answer": "know",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 14,
+     "answer": "what",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 15,
+     "answer": "they",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 16,
+     "answer": "want",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'made them' sounds like MAY-dem. 'know what they' — the t drops: NO-wuh-they.",
+   "audio": "C017_D11.mp3"
+  },
+  {
+   "id": "D12",
+   "text": "Will you ask AI before you buy your next gift? This season's numbers suggest more shopping now starts with AI.",
+   "blanks": [
+    {
+     "index": 0,
+     "answer": "Will",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 1,
+     "answer": "you",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 4,
+     "answer": "before",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 5,
+     "answer": "you",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 8,
+     "answer": "next",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 12,
+     "answer": "numbers",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 13,
+     "answer": "suggest",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 17,
+     "answer": "starts",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 18,
+     "answer": "with",
+     "type": "linking",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'Will you' sounds like WIL-yuh. 'starts with' — the s and w stay clear: STARTS-with.",
+   "audio": "C017_D12.mp3"
+  }
+ ],
+ "vocab": [
+  {
+   "term": "slash prices",
+   "meaning": "to cut prices a lot",
+   "example": "The shop slashed prices on winter coats."
+  },
+  {
+   "term": "set a record",
+   "meaning": "to do something better or more than ever before",
+   "example": "The runner set a record in the final race."
+  },
+  {
+   "term": "up ... percent from last year",
+   "meaning": "higher by that amount than a year ago",
+   "example": "Ticket sales are up 20 percent from last year."
+  },
+  {
+   "term": "jump",
+   "meaning": "to go up suddenly and by a lot",
+   "example": "Bus fares jumped after the new rules."
+  },
+  {
+   "term": "the bigger story",
+   "meaning": "the more important part of the news",
+   "example": "The rain was bad, but the bigger story was the power cut."
+  },
+  {
+   "term": "skip",
+   "meaning": "to not do something and go straight to the next thing",
+   "example": "I skipped breakfast and went right to work."
+  },
+  {
+   "term": "end up on / in",
+   "meaning": "to finally arrive somewhere, often without planning it",
+   "example": "We took a wrong turn and ended up in a small village."
+  },
+  {
+   "term": "hunt for deals",
+   "meaning": "to look around for the lowest prices",
+   "example": "She loves to hunt for deals at the weekend market."
+  },
+  {
+   "term": "track down",
+   "meaning": "to find something after a long search",
+   "example": "It took a week, but I tracked down the old photo."
+  },
+  {
+   "term": "legwork",
+   "meaning": "the hard work of going around and checking things yourself",
+   "example": "Finding a good flat takes a lot of legwork."
+  },
+  {
+   "term": "hand (a job) to",
+   "meaning": "to give a task to someone else to do",
+   "example": "I handed the cooking to my brother tonight."
+  },
+  {
+   "term": "more likely to",
+   "meaning": "with a better chance of doing something",
+   "example": "People are more likely to walk when the weather is nice."
+  },
+  {
+   "term": "leave right away",
+   "meaning": "to go away at once, without waiting",
+   "example": "He came in, saw the line and left right away."
+  }
+ ],
+ "moreFromEmily": [
+  {
+   "kind": "linking",
+   "phrase": "click on a link in the",
+   "soundsLike": "CLICK-uh-nuh-LING-kin-thuh",
+   "sentence": "D5",
+   "note": "Every small word hangs on the next one."
+  },
+  {
+   "kind": "linking",
+   "phrase": "would rather hand that job to a bot",
+   "soundsLike": "wud-RA-ther-HAN-that-JOB-tuh-uh-BOT",
+   "sentence": "D8",
+   "note": "Would gets very short, and the d in hand drops."
+  },
+  {
+   "kind": "linking",
+   "phrase": "Will you ask AI",
+   "soundsLike": "WIL-yuh-ASK-ay-eye",
+   "sentence": "D12",
+   "note": "A question start: will and you melt together."
+  },
+  {
+   "kind": "linking",
+   "phrase": "may already know what they want",
+   "soundsLike": "may-awl-RED-ee-NO-wuh-they-WANT",
+   "sentence": "D11",
+   "note": "The t in what disappears before they."
+  },
+  {
+   "kind": "word",
+   "word": "hand that job to",
+   "stress": "HAND that JOB to",
+   "meaning": "to give a task to someone else",
+   "example": "After lunch, I handed that job to my coworker.",
+   "sentence": "D8"
+  },
+  {
+   "kind": "word",
+   "word": "the bigger story",
+   "stress": "the BIG-ger STOR-ee",
+   "meaning": "the more important part of the news",
+   "example": "The prices went up, but the bigger story was the long lines.",
+   "sentence": "D3"
+  }
+ ]
+}
