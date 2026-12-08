@@ -1,0 +1,893 @@
+{
+ "code": "CTNE 018",
+ "episode": 18,
+ "newsDate": "2026-12-06",
+ "publishDate": "2026-12-09",
+ "title": "Stocks Trade While New York Sleeps",
+ "field": "Economy & Business",
+ "reporter": "David Chen",
+ "youtubeId": "DRULVrEPczw",
+ "thumbnail": "C018_thumb.jpg",
+ "worksheetUrl": "",
+ "sentences": [
+  {
+   "id": "D1",
+   "text": "Since Sunday night, several U.S. exchanges have been open for trading 23 hours a day.",
+   "blanks": [
+    {
+     "index": 2,
+     "answer": "night",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 3,
+     "answer": "several",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 5,
+     "answer": "exchanges",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 6,
+     "answer": "have",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "been",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 8,
+     "answer": "open",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 9,
+     "answer": "for",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 13,
+     "answer": "a",
+     "type": "function",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'have been open for' shrinks: hav-bin-OH-pen-fer. 23 is said 'twenty-three'.",
+   "audio": "C018_D01.mp3"
+  },
+  {
+   "id": "D2",
+   "text": "The new overnight session runs from nine p.m. to four a.m. in New York.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "new",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 2,
+     "answer": "overnight",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 3,
+     "answer": "session",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 4,
+     "answer": "runs",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 5,
+     "answer": "from",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 8,
+     "answer": "to",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "in",
+     "type": "function",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'p.m.' and 'a.m.' are said as letters: PEE-EM, AY-EM. 'runs from' links: RUNZ-frum.",
+   "audio": "C018_D02.mp3"
+  },
+  {
+   "id": "D3",
+   "text": "So who trades while New York sleeps? Many are people on the other side of the world.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "who",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 2,
+     "answer": "trades",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 3,
+     "answer": "while",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 6,
+     "answer": "sleeps",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "Many",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 8,
+     "answer": "are",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "on",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 12,
+     "answer": "other",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'So who trades while' — a question start: so-HOO-TRAYDZ-wile. 'Many are' links: MEN-ee-er.",
+   "audio": "C018_D03.mp3"
+  },
+  {
+   "id": "D4",
+   "text": "Here in Hong Kong, it's the middle of the workday, but back in New York, it's the dead of night.",
+   "blanks": [
+    {
+     "index": 6,
+     "answer": "middle",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "of",
+     "type": "linking",
+     "inVideo": false
+    },
+    {
+     "index": 9,
+     "answer": "workday",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "but",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 15,
+     "answer": "it's",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 16,
+     "answer": "the",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 17,
+     "answer": "dead",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 18,
+     "answer": "of",
+     "type": "linking",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'it's the dead of night' flows as one: its-thuh-DED-uv-NITE.",
+   "audio": "C018_D04.mp3"
+  },
+  {
+   "id": "D5",
+   "text": "The New York Stock Exchange marked the launch here on Monday, just before the first overnight trades went through.",
+   "blanks": [
+    {
+     "index": 5,
+     "answer": "marked",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 6,
+     "answer": "the",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "launch",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 8,
+     "answer": "here",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "just",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 12,
+     "answer": "before",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 17,
+     "answer": "went",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 18,
+     "answer": "through",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'marked the launch here' — launch and here almost touch: LAWNCH-eer. 'went through' stresses THROUGH.",
+   "audio": "C018_D05.mp3"
+  },
+  {
+   "id": "D6",
+   "text": "For investors in Seoul, that new window falls between late morning and early evening, local time.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "investors",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 4,
+     "answer": "that",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 5,
+     "answer": "new",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 6,
+     "answer": "window",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "falls",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 8,
+     "answer": "between",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "and",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 13,
+     "answer": "evening",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'that new window falls between' — window and falls stay clear, between is stressed on TWEEN.",
+   "audio": "C018_D06.mp3"
+  },
+  {
+   "id": "D7",
+   "text": "The move comes amid growing demand in Asia, where one broker in Seoul says it had been pushing for it.",
+   "blanks": [
+    {
+     "index": 2,
+     "answer": "comes",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 3,
+     "answer": "amid",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 4,
+     "answer": "growing",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 5,
+     "answer": "demand",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 8,
+     "answer": "where",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 10,
+     "answer": "broker",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 13,
+     "answer": "says",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 14,
+     "answer": "it",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 15,
+     "answer": "had",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 16,
+     "answer": "been",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 17,
+     "answer": "pushing",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 18,
+     "answer": "for",
+     "type": "function",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'says it had been' melts: SEZ-it-d-bin. 'comes amid' links: KUM-zuh-MID.",
+   "audio": "C018_D07.mp3"
+  },
+  {
+   "id": "D8",
+   "text": "One U.S. bank says that demand comes mostly from individual investors, while big institutions remain lukewarm.",
+   "blanks": [
+    {
+     "index": 4,
+     "answer": "that",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 5,
+     "answer": "demand",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 6,
+     "answer": "comes",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "mostly",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 8,
+     "answer": "from",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 9,
+     "answer": "individual",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 13,
+     "answer": "institutions",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 14,
+     "answer": "remain",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 15,
+     "answer": "lukewarm",
+     "type": "vocab",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'comes mostly from' runs together: KUMZ-MOST-lee-frum. 'lukewarm' is LUKE-warm.",
+   "audio": "C018_D08.mp3"
+  },
+  {
+   "id": "D9",
+   "text": "The market still isn't open around the clock: trading pauses for an hour every evening, and weekends stay closed.",
+   "blanks": [
+    {
+     "index": 2,
+     "answer": "still",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 3,
+     "answer": "isn't",
+     "type": "contraction",
+     "inVideo": true
+    },
+    {
+     "index": 4,
+     "answer": "open",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 5,
+     "answer": "around",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 6,
+     "answer": "the",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "clock",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 9,
+     "answer": "pauses",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "for",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 11,
+     "answer": "an",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 17,
+     "answer": "stay",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'around the clock' is one chunk: uh-ROWND-thuh-CLOCK. 'isn't open' links: IZ-nt-OH-pen.",
+   "audio": "C018_D09.mp3"
+  },
+  {
+   "id": "D10",
+   "text": "Before the launch, overnight trading made up only a tiny share of daily volume, by one estimate.",
+   "blanks": [
+    {
+     "index": 0,
+     "answer": "Before",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 2,
+     "answer": "launch",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 5,
+     "answer": "made",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 6,
+     "answer": "up",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "only",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 9,
+     "answer": "tiny",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "share",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 13,
+     "answer": "volume",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 16,
+     "answer": "estimate",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'made up only a' links: MAY-dup-OHN-lee-uh. 'tiny share' stresses both words.",
+   "audio": "C018_D10.mp3"
+  },
+  {
+   "id": "D11",
+   "text": "And with fewer buyers and sellers at night, trading can be thin, potentially leading to sharper price swings.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "with",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 2,
+     "answer": "fewer",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 5,
+     "answer": "sellers",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 6,
+     "answer": "at",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "night",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 9,
+     "answer": "can",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "be",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "thin",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 12,
+     "answer": "potentially",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 15,
+     "answer": "sharper",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 17,
+     "answer": "swings",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'can be thin' — can gets very small: kn-bee-THIN. 'potentially' is puh-TEN-shuh-lee.",
+   "audio": "C018_D11.mp3"
+  },
+  {
+   "id": "D12",
+   "text": "Whether night trading catches on remains unclear, but Hong Kong's exchange is already weighing longer hours of its own.",
+   "blanks": [
+    {
+     "index": 0,
+     "answer": "Whether",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 3,
+     "answer": "catches",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 4,
+     "answer": "on",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 5,
+     "answer": "remains",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 6,
+     "answer": "unclear",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 12,
+     "answer": "already",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 13,
+     "answer": "weighing",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 14,
+     "answer": "longer",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 16,
+     "answer": "of",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 17,
+     "answer": "its",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'catches on remains unclear' — the subject is the whole 'whether' chunk, so listen for remains.",
+   "audio": "C018_D12.mp3"
+  }
+ ],
+ "vocab": [
+  {
+   "term": "night shift",
+   "meaning": "work done at night, while most people sleep",
+   "example": "My uncle works the night shift at the hospital."
+  },
+  {
+   "term": "overnight session",
+   "meaning": "the trading hours during the night",
+   "example": "Some traders stay up for the overnight session."
+  },
+  {
+   "term": "the dead of night",
+   "meaning": "the middle of the night, when all is quiet",
+   "example": "The phone rang in the dead of night."
+  },
+  {
+   "term": "on the other side of the world",
+   "meaning": "very far away, in a distant country",
+   "example": "My sister lives on the other side of the world."
+  },
+  {
+   "term": "mark (an event)",
+   "meaning": "to celebrate or remember a special moment",
+   "example": "We had a small party to mark her new job."
+  },
+  {
+   "term": "go through",
+   "meaning": "(of a deal or payment) to be completed",
+   "example": "My card payment didn't go through."
+  },
+  {
+   "term": "comes amid",
+   "meaning": "happens at the same time as something else",
+   "example": "The price rise comes amid a hot summer."
+  },
+  {
+   "term": "push for",
+   "meaning": "to keep asking strongly for something",
+   "example": "Parents are pushing for a longer school break."
+  },
+  {
+   "term": "individual investors",
+   "meaning": "ordinary people who buy and sell stocks",
+   "example": "Many individual investors use phone apps."
+  },
+  {
+   "term": "remain lukewarm",
+   "meaning": "to stay only a little interested",
+   "example": "Fans remained lukewarm about the new logo."
+  },
+  {
+   "term": "around the clock",
+   "meaning": "all day and all night, without stopping",
+   "example": "The shop is open around the clock."
+  },
+  {
+   "term": "make up a (tiny) share of",
+   "meaning": "to be a (very) small part of the total",
+   "example": "Bikes make up a tiny share of city traffic."
+  },
+  {
+   "term": "thin (trading)",
+   "meaning": "with very few buyers and sellers",
+   "example": "Trading was thin on the holiday."
+  },
+  {
+   "term": "price swings",
+   "meaning": "big, quick changes in price",
+   "example": "Fresh fruit can see sharp price swings."
+  },
+  {
+   "term": "catch on",
+   "meaning": "to become popular and stay that way",
+   "example": "The new dance caught on fast at school."
+  },
+  {
+   "term": "remains unclear",
+   "meaning": "is still not known",
+   "example": "Why the train stopped remains unclear."
+  },
+  {
+   "term": "weigh (a plan)",
+   "meaning": "to think carefully about something before deciding",
+   "example": "The city is weighing a new bus line."
+  }
+ ],
+ "moreFromEmily": [
+  {
+   "kind": "word",
+   "word": "mark",
+   "stress": "MARK",
+   "meaning": "to celebrate a special moment",
+   "example": "Fireworks marked the start of the new year.",
+   "sentence": "D5"
+  },
+  {
+   "kind": "word",
+   "word": "go through",
+   "stress": "go THROUGH",
+   "meaning": "(of a deal or payment) to be completed",
+   "example": "The online order finally went through.",
+   "sentence": "D5"
+  },
+  {
+   "kind": "word",
+   "word": "thin",
+   "stress": "THIN",
+   "meaning": "(of trading or a market) with very few people taking part",
+   "example": "The streets were thin with shoppers after dark.",
+   "sentence": "D11"
+  },
+  {
+   "kind": "word",
+   "word": "around the clock",
+   "stress": "uh-ROWND-thuh-CLOCK",
+   "meaning": "all day and all night",
+   "example": "Workers fixed the road around the clock.",
+   "sentence": "D9"
+  },
+  {
+   "kind": "linking",
+   "phrase": "have been open for",
+   "soundsLike": "hav-bin-OH-pen-fer",
+   "sentence": "D1",
+   "note": "Have and been both shrink, so open stands out."
+  },
+  {
+   "kind": "linking",
+   "phrase": "marked the launch here",
+   "soundsLike": "MARKT-thuh-LAWNCH-eer",
+   "sentence": "D5",
+   "note": "The h in here almost disappears after launch."
+  }
+ ]
+}
