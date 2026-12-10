@@ -1,0 +1,843 @@
+{
+ "code": "CTNE 019",
+ "episode": 19,
+ "newsDate": "2026-12-09",
+ "publishDate": "2026-12-11",
+ "title": "No Social Media Until 16",
+ "field": "Politics & World",
+ "reporter": "Marcus Jordan",
+ "youtubeId": "XcfVd8Dw-f8",
+ "thumbnail": "C019_thumb.jpg",
+ "worksheetUrl": "",
+ "sentences": [
+  {
+   "id": "D1",
+   "text": "It's been a year since Australia barred children under 16 from having accounts on major social media platforms.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "been",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 2,
+     "answer": "a",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 4,
+     "answer": "since",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 6,
+     "answer": "barred",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "from",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 12,
+     "answer": "accounts",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 13,
+     "answer": "on",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 14,
+     "answer": "major",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'It's been a' runs together: its-BIN-uh. 'accounts on' links: uh-KOWN-tson.",
+   "audio": "C019_D01.mp3"
+  },
+  {
+   "id": "D2",
+   "text": "The law puts the burden on companies, not parents or children, to make sure account holders are old enough.",
+   "blanks": [
+    {
+     "index": 2,
+     "answer": "puts",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 3,
+     "answer": "the",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 4,
+     "answer": "burden",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 5,
+     "answer": "on",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 8,
+     "answer": "parents",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 12,
+     "answer": "make",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 13,
+     "answer": "sure",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 15,
+     "answer": "holders",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'puts the' gets squeezed: PUTS-thuh. 'burden on' links: BUR-den-on.",
+   "audio": "C019_D02.mp3"
+  },
+  {
+   "id": "D3",
+   "text": "So what has actually changed, and what looks much the same as before?",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "what",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 2,
+     "answer": "has",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 3,
+     "answer": "actually",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 4,
+     "answer": "changed",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "looks",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 8,
+     "answer": "much",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 9,
+     "answer": "the",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "as",
+     "type": "function",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'what has' is quick: WUT-haz. 'much the same as' flows as one: much-thuh-SAME-uz.",
+   "audio": "C019_D03.mp3"
+  },
+  {
+   "id": "D4",
+   "text": "The government said it wanted to shield young people from harmful content and features designed to keep them scrolling.",
+   "blanks": [
+    {
+     "index": 4,
+     "answer": "wanted",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 5,
+     "answer": "to",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 6,
+     "answer": "shield",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 9,
+     "answer": "from",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "harmful",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 13,
+     "answer": "features",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 14,
+     "answer": "designed",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 18,
+     "answer": "scrolling",
+     "type": "vocab",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'wanted to' shrinks: WAHN-tid-tuh. 'keep them' is said KEEP-thum.",
+   "audio": "C019_D04.mp3"
+  },
+  {
+   "id": "D5",
+   "text": "In a survey by a government research agency, parents reported less online bullying than before the ban took effect.",
+   "blanks": [
+    {
+     "index": 2,
+     "answer": "survey",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 3,
+     "answer": "by",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 5,
+     "answer": "government",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 7,
+     "answer": "agency",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 9,
+     "answer": "reported",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "less",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 12,
+     "answer": "bullying",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 17,
+     "answer": "took",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 18,
+     "answer": "effect",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'In a survey by a' — the small words almost hide: in-uh-SUR-vay-by-uh.",
+   "audio": "C019_D05.mp3"
+  },
+  {
+   "id": "D6",
+   "text": "But researchers caution that other factors may have played a role too, including heavy media coverage of online dangers.",
+   "blanks": [
+    {
+     "index": 2,
+     "answer": "caution",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 5,
+     "answer": "factors",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 6,
+     "answer": "may",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "have",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "role",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "too",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 15,
+     "answer": "coverage",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 16,
+     "answer": "of",
+     "type": "function",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'may have played a role' — have shrinks to uv: MAY-uv-PLAYD-uh-ROLE.",
+   "audio": "C019_D06.mp3"
+  },
+  {
+   "id": "D7",
+   "text": "Three months in, Australia's online regulator found more than eight in ten children surveyed were still using age-restricted platforms.",
+   "blanks": [
+    {
+     "index": 5,
+     "answer": "regulator",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 6,
+     "answer": "found",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "more",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 8,
+     "answer": "than",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 13,
+     "answer": "surveyed",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 14,
+     "answer": "were",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 15,
+     "answer": "still",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 16,
+     "answer": "using",
+     "type": "vocab",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'more than' is light: MOR-thun. 'eight in ten' links: AY-tin-TEN.",
+   "audio": "C019_D07.mp3"
+  },
+  {
+   "id": "D8",
+   "text": "Fewer children had their own accounts, but the regulator blames weak age checks for letting many slip through.",
+   "blanks": [
+    {
+     "index": 0,
+     "answer": "Fewer",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 3,
+     "answer": "their",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 6,
+     "answer": "but",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 9,
+     "answer": "blames",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "age",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 13,
+     "answer": "for",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 16,
+     "answer": "slip",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 17,
+     "answer": "through",
+     "type": "vocab",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'had their own' is quick: had-ther-OHN. 'slip through' stresses THROUGH.",
+   "audio": "C019_D08.mp3"
+  },
+  {
+   "id": "D9",
+   "text": "With several platforms under scrutiny, the regulator is cracking down: this week, TikTok became the first to be fined.",
+   "blanks": [
+    {
+     "index": 0,
+     "answer": "With",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 3,
+     "answer": "under",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 4,
+     "answer": "scrutiny",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 8,
+     "answer": "cracking",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 9,
+     "answer": "down",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 15,
+     "answer": "first",
+     "type": "linking",
+     "inVideo": false
+    },
+    {
+     "index": 16,
+     "answer": "to",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 17,
+     "answer": "be",
+     "type": "linking",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'cracking down' stresses DOWN. 'to be fined' — to and be are tiny: tuh-bee-FYND.",
+   "audio": "C019_D09.mp3"
+  },
+  {
+   "id": "D10",
+   "text": "TikTok allegedly failed to hand over documents, though it says it's still working with the regulator to comply.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "allegedly",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 2,
+     "answer": "failed",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 4,
+     "answer": "hand",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 5,
+     "answer": "over",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "it's",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "still",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 12,
+     "answer": "working",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 13,
+     "answer": "with",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 17,
+     "answer": "comply",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'it's still' — two S sounds become one: it-STILL. 'hand over' links: HAN-DOH-ver.",
+   "audio": "C019_D10.mp3"
+  },
+  {
+   "id": "D11",
+   "text": "Meanwhile, other countries are following suit: Malaysia and Indonesia already have limits, and Britain plans its own next May.",
+   "blanks": [
+    {
+     "index": 2,
+     "answer": "countries",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 4,
+     "answer": "following",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 5,
+     "answer": "suit",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 9,
+     "answer": "already",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "have",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 14,
+     "answer": "plans",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 15,
+     "answer": "its",
+     "type": "linking",
+     "inVideo": true
+    },
+    {
+     "index": 17,
+     "answer": "next",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'following suit' — suit rhymes with boot. 'plans its' links: PLAN-zits.",
+   "audio": "C019_D11.mp3"
+  },
+  {
+   "id": "D12",
+   "text": "For now, the picture is mixed, raising questions about whether companies can make age checks work.",
+   "blanks": [
+    {
+     "index": 3,
+     "answer": "picture",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 4,
+     "answer": "is",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 5,
+     "answer": "mixed",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 6,
+     "answer": "raising",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "questions",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 8,
+     "answer": "about",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "can",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 15,
+     "answer": "work",
+     "type": "vocab",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'questions about' links: KWES-chun-zuh-BOWT. 'can' gets very small: kn.",
+   "audio": "C019_D12.mp3"
+  }
+ ],
+ "vocab": [
+  {
+   "term": "bar … from",
+   "meaning": "to officially not let someone do something",
+   "example": "The club barred him from coming back."
+  },
+  {
+   "term": "put the burden on",
+   "meaning": "to make someone responsible for something hard",
+   "example": "The new plan puts the burden on small shops."
+  },
+  {
+   "term": "account holder",
+   "meaning": "the person an account belongs to",
+   "example": "Only the account holder can change the password."
+  },
+  {
+   "term": "much the same",
+   "meaning": "almost not changed",
+   "example": "The town looks much the same as it did ten years ago."
+  },
+  {
+   "term": "shield … from",
+   "meaning": "to protect someone from something bad",
+   "example": "She held up her bag to shield her face from the sun."
+  },
+  {
+   "term": "(online) bullying",
+   "meaning": "being cruel to someone again and again (on the internet)",
+   "example": "The school held a talk about online bullying."
+  },
+  {
+   "term": "take effect",
+   "meaning": "(of a rule or law) to start working",
+   "example": "The new bus fares take effect next week."
+  },
+  {
+   "term": "caution that",
+   "meaning": "to warn people to be careful about an idea",
+   "example": "Doctors caution that the results are still early."
+  },
+  {
+   "term": "play a role",
+   "meaning": "to be one of the reasons for something",
+   "example": "Good weather played a role in the big turnout."
+  },
+  {
+   "term": "blame A for B",
+   "meaning": "to say that A caused something bad",
+   "example": "He blamed the traffic for his late arrival."
+  },
+  {
+   "term": "slip through",
+   "meaning": "to get past a check without being stopped",
+   "example": "A few spelling mistakes slipped through."
+  },
+  {
+   "term": "under scrutiny",
+   "meaning": "being watched and checked very carefully",
+   "example": "The company's safety record is under scrutiny."
+  },
+  {
+   "term": "crack down",
+   "meaning": "to get much stricter with people who break the rules",
+   "example": "The city is cracking down on illegal parking."
+  },
+  {
+   "term": "allegedly",
+   "meaning": "said to be true, but not yet proven",
+   "example": "He allegedly took the money from the office."
+  },
+  {
+   "term": "hand over",
+   "meaning": "to give something to someone who asks for it",
+   "example": "Please hand over your ticket at the gate."
+  },
+  {
+   "term": "comply",
+   "meaning": "to do what a rule or order says",
+   "example": "All drivers must comply with the new speed limit."
+  },
+  {
+   "term": "follow suit",
+   "meaning": "to do the same thing someone else has just done",
+   "example": "One café cut its prices, and others followed suit."
+  },
+  {
+   "term": "the picture is mixed",
+   "meaning": "some things are good and some are not",
+   "example": "Sales are up, but overall the picture is mixed."
+  },
+  {
+   "term": "raise questions about",
+   "meaning": "to make people wonder or doubt",
+   "example": "The delay raised questions about the whole plan."
+  }
+ ],
+ "moreFromEmily": [
+  {
+   "kind": "word",
+   "word": "follow suit",
+   "stress": "follow SUIT",
+   "meaning": "to do the same thing someone else has just done",
+   "example": "When one store opened on Sundays, the rest followed suit.",
+   "sentence": "D11"
+  },
+  {
+   "kind": "word",
+   "word": "caution",
+   "stress": "CAW-shun",
+   "meaning": "(as a verb) to warn people to be careful about an idea",
+   "example": "Teachers caution that one test doesn't tell the whole story.",
+   "sentence": "D6"
+  },
+  {
+   "kind": "word",
+   "word": "bullying",
+   "stress": "BULL-ee-ing",
+   "meaning": "being cruel to someone weaker, again and again",
+   "example": "The teacher stepped in to stop the bullying.",
+   "sentence": "D5"
+  },
+  {
+   "kind": "word",
+   "word": "the picture is mixed",
+   "stress": "the PIC-ture is MIXED",
+   "meaning": "some things are good and some are not",
+   "example": "Some shops are busy and some are empty, so the picture is mixed.",
+   "sentence": "D12"
+  },
+  {
+   "kind": "linking",
+   "phrase": "became the first to be fined",
+   "soundsLike": "bih-KAYM-thuh-FURST-tuh-bee-FYND",
+   "sentence": "D9",
+   "note": "To and be are tiny, so first and fined stand out."
+  },
+  {
+   "kind": "linking",
+   "phrase": "had their own accounts",
+   "soundsLike": "had-ther-OH-nuh-KOWNTS",
+   "sentence": "D8",
+   "note": "Own runs straight into accounts."
+  }
+ ]
+}
