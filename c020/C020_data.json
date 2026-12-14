@@ -1,0 +1,704 @@
+{
+ "code": "CTNE 020",
+ "episode": 20,
+ "newsDate": "2026-12-08",
+ "publishDate": "2026-12-16",
+ "title": "Where Does Your Power Bank Go?",
+ "field": "Politics & World",
+ "reporter": "Marcus Jordan",
+ "youtubeId": "_-jH1q_nTjo",
+ "thumbnail": "C020_thumb.jpg",
+ "worksheetUrl": "",
+ "sentences": [
+  {
+   "id": "D1",
+   "text": "Holiday flyers, check your bags.",
+   "blanks": [
+    {
+     "index": 2,
+     "answer": "check",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 3,
+     "answer": "your",
+     "type": "function",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'check your' runs together: CHEK-yer.",
+   "audio": "C020_D01.mp3"
+  },
+  {
+   "id": "D2",
+   "text": "Many travelers are still unsure where power banks should go.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "travelers",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 3,
+     "answer": "still",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 4,
+     "answer": "unsure",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 8,
+     "answer": "should",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 9,
+     "answer": "go",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'should go' is quick: shud-GO. 'are still' links: ar-STILL.",
+   "audio": "C020_D02.mp3"
+  },
+  {
+   "id": "D3",
+   "text": "A new airline industry survey finds that four in ten travelers think power banks can go in checked bags.",
+   "blanks": [
+    {
+     "index": 2,
+     "answer": "airline",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 3,
+     "answer": "industry",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 5,
+     "answer": "finds",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 7,
+     "answer": "four",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 8,
+     "answer": "in",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 9,
+     "answer": "ten",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "think",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 14,
+     "answer": "can",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 15,
+     "answer": "go",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 16,
+     "answer": "in",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 17,
+     "answer": "checked",
+     "type": "vocab",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'can go in' is light and fast: kn-go-IN. 'four in ten' links: FOR-in-TEN.",
+   "audio": "C020_D03.mp3"
+  },
+  {
+   "id": "D4",
+   "text": "They can't, because if a battery catches fire down in the cargo hold, there's not much the crew can do about it.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "can't",
+     "type": "contraction",
+     "inVideo": false
+    },
+    {
+     "index": 6,
+     "answer": "catches",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "fire",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "cargo",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 12,
+     "answer": "hold",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 14,
+     "answer": "not",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 15,
+     "answer": "much",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 19,
+     "answer": "do",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 20,
+     "answer": "about",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 21,
+     "answer": "it",
+     "type": "function",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'catches fire' links: KACH-iz-FIRE. 'do about it' sounds like one word: DOO-uh-BOW-dit.",
+   "audio": "C020_D04.mp3"
+  },
+  {
+   "id": "D5",
+   "text": "Up in the cabin, though, flight attendants can spot a problem and deal with it right away.",
+   "blanks": [
+    {
+     "index": 3,
+     "answer": "cabin",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 4,
+     "answer": "though",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 6,
+     "answer": "attendants",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 8,
+     "answer": "spot",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "problem",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 12,
+     "answer": "deal",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 13,
+     "answer": "with",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 14,
+     "answer": "it",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 16,
+     "answer": "away",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'though' comes in the middle and is soft: thoh. 'deal with it' links: DEEL-with-it.",
+   "audio": "C020_D05.mp3"
+  },
+  {
+   "id": "D6",
+   "text": "The reminder comes from IATA and EASA, Europe's air safety agency, ahead of the holiday travel rush.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "reminder",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 3,
+     "answer": "from",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 9,
+     "answer": "safety",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 10,
+     "answer": "agency",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 11,
+     "answer": "ahead",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 12,
+     "answer": "of",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 16,
+     "answer": "rush",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'comes from' links: KUMZ-frum. 'ahead of the' is quick: uh-HED-uv-thuh.",
+   "audio": "C020_D06.mp3"
+  },
+  {
+   "id": "D7",
+   "text": "Still, nearly two-thirds of those surveyed say they know the rules very well.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "nearly",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 3,
+     "answer": "of",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 5,
+     "answer": "surveyed",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 8,
+     "answer": "know",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 9,
+     "answer": "the",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "rules",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "very",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 12,
+     "answer": "well",
+     "type": "vocab",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'those surveyed' is the subject; listen for 'say' after it.",
+   "audio": "C020_D07.mp3"
+  },
+  {
+   "id": "D8",
+   "text": "And about one in five believe a swollen or hot battery is fine to use, as long as it isn't smoking.",
+   "blanks": [
+    {
+     "index": 5,
+     "answer": "believe",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "swollen",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 8,
+     "answer": "or",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 9,
+     "answer": "hot",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 12,
+     "answer": "fine",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 13,
+     "answer": "to",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 14,
+     "answer": "use",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 16,
+     "answer": "long",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 17,
+     "answer": "as",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 19,
+     "answer": "isn't",
+     "type": "contraction",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'fine to use' links: FINE-tuh-YOOZ. The T in 'isn't' is very soft: IZ-n.",
+   "audio": "C020_D08.mp3"
+  },
+  {
+   "id": "D9",
+   "text": "Both groups also say to tell the crew right away if a device gets hot, swollen, or smells strange.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "groups",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 5,
+     "answer": "tell",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 8,
+     "answer": "right",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 9,
+     "answer": "away",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 15,
+     "answer": "swollen",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 17,
+     "answer": "smells",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 18,
+     "answer": "strange",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'tell the crew' links: TEL-thuh-CREW. 'right away' becomes RY-tuh-WAY.",
+   "audio": "C020_D09.mp3"
+  },
+  {
+   "id": "D10",
+   "text": "So keep power banks in your carry-on, and if that bag has to go in the cargo hold, take them out first.",
+   "blanks": [
+    {
+     "index": 5,
+     "answer": "your",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 6,
+     "answer": "carry-on",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "bag",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 11,
+     "answer": "has",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 12,
+     "answer": "to",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 13,
+     "answer": "go",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 16,
+     "answer": "cargo",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 17,
+     "answer": "hold",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 18,
+     "answer": "take",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 20,
+     "answer": "out",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 21,
+     "answer": "first",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'has to go' becomes HAS-tuh-GO. 'take them out' sounds like TAY-kum-OUT.",
+   "audio": "C020_D10.mp3"
+  }
+ ],
+ "vocab": [
+  {
+   "term": "power bank",
+   "meaning": "a small battery you carry to charge your phone",
+   "example": "I always keep a power bank in my bag."
+  },
+  {
+   "term": "checked bag",
+   "meaning": "a big bag you give to the airline at the counter",
+   "example": "My checked bag was heavier than I thought."
+  },
+  {
+   "term": "carry-on (bag)",
+   "meaning": "a small bag you keep with you on the plane",
+   "example": "Put your laptop in your carry-on."
+  },
+  {
+   "term": "cargo hold",
+   "meaning": "the space under a plane where bags are kept",
+   "example": "All the big suitcases go in the cargo hold."
+  },
+  {
+   "term": "catch fire",
+   "meaning": "to start to burn",
+   "example": "Old wires can catch fire if they get too hot."
+  },
+  {
+   "term": "there's not much … can do about it",
+   "meaning": "there is almost no way to fix it",
+   "example": "It's raining, and there's not much we can do about it."
+  },
+  {
+   "term": "spot (a problem)",
+   "meaning": "to notice something, often something wrong",
+   "example": "She spotted a mistake in the report."
+  },
+  {
+   "term": "deal with",
+   "meaning": "to take action to fix a problem",
+   "example": "The manager will deal with your complaint."
+  },
+  {
+   "term": "right away",
+   "meaning": "now, without waiting",
+   "example": "Please call me back right away."
+  },
+  {
+   "term": "those surveyed",
+   "meaning": "the people who answered a survey",
+   "example": "Most of those surveyed want more holidays."
+  },
+  {
+   "term": "swollen",
+   "meaning": "bigger than normal, puffed up",
+   "example": "His ankle was swollen after the game."
+  },
+  {
+   "term": "fine to (use)",
+   "meaning": "okay to (use)",
+   "example": "This water is fine to drink."
+  },
+  {
+   "term": "as long as",
+   "meaning": "only if",
+   "example": "You can borrow my car as long as you drive carefully."
+  },
+  {
+   "term": "ahead of",
+   "meaning": "before (an event)",
+   "example": "Shops are busy ahead of the holidays."
+  },
+  {
+   "term": "travel rush",
+   "meaning": "a busy time when many people travel",
+   "example": "Book early to beat the holiday travel rush."
+  },
+  {
+   "term": "take … out",
+   "meaning": "to remove something from a bag or box",
+   "example": "Take your phone out before the X-ray check."
+  }
+ ],
+ "moreFromEmily": [
+  {
+   "kind": "word",
+   "word": "ahead of",
+   "stress": "uh-HED uv",
+   "meaning": "before an event",
+   "example": "The roads got busy ahead of the long weekend.",
+   "sentence": "D6"
+  },
+  {
+   "kind": "word",
+   "word": "rush",
+   "stress": "RUSH",
+   "meaning": "(noun) a busy time when lots of people do the same thing",
+   "example": "I left early to avoid the morning rush.",
+   "sentence": "D6"
+  },
+  {
+   "kind": "word",
+   "word": "reminder",
+   "stress": "ri-MIND-er",
+   "meaning": "a message that helps you remember something",
+   "example": "I got a reminder about my dentist appointment.",
+   "sentence": "D6"
+  },
+  {
+   "kind": "word",
+   "word": "smell strange",
+   "stress": "smell STRANGE",
+   "meaning": "to have an odd smell, a sign something may be wrong",
+   "example": "The milk smells strange, so don't drink it.",
+   "sentence": "D9"
+  },
+  {
+   "kind": "linking",
+   "phrase": "right away",
+   "soundsLike": "RY-tuh-WAY",
+   "sentence": "D9",
+   "note": "The T in right becomes a quick D-like sound and joins away."
+  },
+  {
+   "kind": "linking",
+   "phrase": "has to go",
+   "soundsLike": "HAS-tuh-GO",
+   "sentence": "D10",
+   "note": "To becomes a tiny tuh between has and go."
+  }
+ ]
+}
