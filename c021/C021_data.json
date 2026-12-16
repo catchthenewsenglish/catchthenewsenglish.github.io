@@ -1,0 +1,740 @@
+{
+ "code": "CTNE 021",
+ "episode": 21,
+ "newsDate": "2026-12-15",
+ "publishDate": "2026-12-18",
+ "title": "Europe Says Yes to Assisted Driving",
+ "field": "Science & Tech",
+ "reporter": "Sarah Jenkins",
+ "youtubeId": "qU5LEPxfb1w",
+ "thumbnail": "C021_thumb.jpg",
+ "worksheetUrl": "",
+ "sentences": [
+  {
+   "id": "D1",
+   "text": "EU countries back Tesla's assisted driving system for use across the bloc.",
+   "blanks": [
+    {
+     "index": 2,
+     "answer": "back",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 4,
+     "answer": "assisted",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 5,
+     "answer": "driving",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 9,
+     "answer": "across",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 11,
+     "answer": "bloc",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'back Tesla's' links: BAK-TES-luhz. 'across the' is quick: uh-KROS-thuh.",
+   "audio": "C021_D01.mp3"
+  },
+  {
+   "id": "D2",
+   "text": "The car can steer and brake, but the driver must stay in charge. CTNE's Sarah Jenkins explains.",
+   "blanks": [
+    {
+     "index": 3,
+     "answer": "steer",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 5,
+     "answer": "brake",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 9,
+     "answer": "must",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 11,
+     "answer": "in",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 12,
+     "answer": "charge",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'steer and brake' links: STEER-un-BRAKE. 'stay in charge' flows: STAY-in-CHARJ.",
+   "audio": "C021_D02.mp3"
+  },
+  {
+   "id": "D3",
+   "text": "European Union countries have voted to give Tesla's assisted driving system a green light across the 27-nation bloc.",
+   "blanks": [
+    {
+     "index": 3,
+     "answer": "have",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 4,
+     "answer": "voted",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 6,
+     "answer": "give",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 8,
+     "answer": "assisted",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 9,
+     "answer": "driving",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 12,
+     "answer": "green",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 13,
+     "answer": "light",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 14,
+     "answer": "across",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 17,
+     "answer": "bloc",
+     "type": "vocab",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'have voted' is quick: uv-VOH-tid. Wait for 'a green light' — it comes after a long middle.",
+   "audio": "C021_D03.mp3"
+  },
+  {
+   "id": "D4",
+   "text": "Once the system is switched on, the car can steer, speed up and brake by itself, doing much of the driving.",
+   "blanks": [
+    {
+     "index": 0,
+     "answer": "Once",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 4,
+     "answer": "switched",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 5,
+     "answer": "on",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 9,
+     "answer": "steer",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "speed",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "up",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 13,
+     "answer": "brake",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 14,
+     "answer": "by",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 15,
+     "answer": "itself",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 16,
+     "answer": "doing",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 20,
+     "answer": "driving",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'switched on' joins: SWICH-ton. 'speed up' links: SPEE-dup.",
+   "audio": "C021_D04.mp3"
+  },
+  {
+   "id": "D5",
+   "text": "But regulators call it driver assistance, so the person behind the wheel must stay alert, ready to take over at any moment.",
+   "blanks": [
+    {
+     "index": 2,
+     "answer": "call",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 4,
+     "answer": "driver",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 5,
+     "answer": "assistance",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 9,
+     "answer": "behind",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "wheel",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 13,
+     "answer": "stay",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 14,
+     "answer": "alert",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 15,
+     "answer": "ready",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 17,
+     "answer": "take",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 18,
+     "answer": "over",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 19,
+     "answer": "at",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 20,
+     "answer": "any",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 21,
+     "answer": "moment",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'call it' links: KAW-lit. 'take over at any' runs together: tay-KOH-ver-a-DEN-ee.",
+   "audio": "C021_D05.mp3"
+  },
+  {
+   "id": "D6",
+   "text": "In Europe, the feature was once known as Full Self-Driving, Supervised, but Tesla renamed it Tesla Assisted Driving in October.",
+   "blanks": [
+    {
+     "index": 3,
+     "answer": "feature",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 5,
+     "answer": "once",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 6,
+     "answer": "known",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 13,
+     "answer": "renamed",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 19,
+     "answer": "October",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'known as' links: NOH-naz. 'renamed it' joins: ri-NAYM-dit.",
+   "audio": "C021_D06.mp3"
+  },
+  {
+   "id": "D7",
+   "text": "Dutch regulators were the first to sign off on the system in April, and more than ten other countries have followed suit.",
+   "blanks": [
+    {
+     "index": 2,
+     "answer": "were",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 4,
+     "answer": "first",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 6,
+     "answer": "sign",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "off",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 8,
+     "answer": "on",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 12,
+     "answer": "April",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 14,
+     "answer": "more",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 15,
+     "answer": "than",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 19,
+     "answer": "have",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 20,
+     "answer": "followed",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 21,
+     "answer": "suit",
+     "type": "vocab",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'sign off on' runs together: sy-NOFF-on. 'suit' sounds like SOOT.",
+   "audio": "C021_D07.mp3"
+  },
+  {
+   "id": "D8",
+   "text": "Before the vote, a European road safety group urged member countries to hold off, arguing the test results should've been made public.",
+   "blanks": [
+    {
+     "index": 2,
+     "answer": "vote",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 6,
+     "answer": "safety",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 7,
+     "answer": "group",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 8,
+     "answer": "urged",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "countries",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 12,
+     "answer": "hold",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 13,
+     "answer": "off",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 14,
+     "answer": "arguing",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 16,
+     "answer": "test",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 17,
+     "answer": "results",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 18,
+     "answer": "should've",
+     "type": "contraction",
+     "inVideo": true
+    },
+    {
+     "index": 19,
+     "answer": "been",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 20,
+     "answer": "made",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 21,
+     "answer": "public",
+     "type": "vocab",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'hold off' links: HOHL-DOFF. 'should've been' is very quick: SHUD-uv-bin.",
+   "audio": "C021_D08.mp3"
+  },
+  {
+   "id": "D9",
+   "text": "Dutch regulators say they tested the system for more than eighteen months before approving it.",
+   "blanks": [
+    {
+     "index": 4,
+     "answer": "tested",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 10,
+     "answer": "eighteen",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 11,
+     "answer": "months",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 13,
+     "answer": "approving",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'tested the' blurs: TES-tid-thuh. 'approving it' links: uh-PROO-ving-it.",
+   "audio": "C021_D09.mp3"
+  },
+  {
+   "id": "D10",
+   "text": "Formal approval from the European Commission is expected in January, and Tesla says it'll start rolling the system out soon after.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "approval",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "expected",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 9,
+     "answer": "January",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 13,
+     "answer": "it'll",
+     "type": "contraction",
+     "inVideo": true
+    },
+    {
+     "index": 14,
+     "answer": "start",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 15,
+     "answer": "rolling",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 18,
+     "answer": "out",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 19,
+     "answer": "soon",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 20,
+     "answer": "after",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'it'll start' is quick: IT-ul-START. 'out' comes at the very end — listen for it.",
+   "audio": "C021_D10.mp3"
+  }
+ ],
+ "vocab": [
+  {
+   "term": "bloc",
+   "meaning": "a group of countries that work together",
+   "example": "The EU is the biggest trading bloc in Europe."
+  },
+  {
+   "term": "back (verb)",
+   "meaning": "to support",
+   "example": "Most of the team backed the new plan."
+  },
+  {
+   "term": "in charge",
+   "meaning": "in control, responsible",
+   "example": "Who is in charge of the project?"
+  },
+  {
+   "term": "give … a green light",
+   "meaning": "to allow something to go ahead",
+   "example": "The city gave the new park a green light."
+  },
+  {
+   "term": "switch on",
+   "meaning": "to turn on",
+   "example": "Switch on the light, please."
+  },
+  {
+   "term": "steer",
+   "meaning": "to turn the wheel and control where a car goes",
+   "example": "Steer left at the next corner."
+  },
+  {
+   "term": "speed up",
+   "meaning": "to go faster",
+   "example": "The bus sped up on the highway."
+  },
+  {
+   "term": "by itself",
+   "meaning": "with no help, alone",
+   "example": "The door closed by itself."
+  },
+  {
+   "term": "behind the wheel",
+   "meaning": "driving a car",
+   "example": "She was behind the wheel for six hours."
+  },
+  {
+   "term": "stay alert",
+   "meaning": "to keep paying attention",
+   "example": "Stay alert when you cross the street."
+  },
+  {
+   "term": "take over",
+   "meaning": "to take control from someone",
+   "example": "You look tired. Let me take over."
+  },
+  {
+   "term": "sign off on",
+   "meaning": "to give official approval to",
+   "example": "The boss signed off on my holiday."
+  },
+  {
+   "term": "follow suit",
+   "meaning": "to do the same thing as someone else",
+   "example": "One shop cut prices, and others followed suit."
+  },
+  {
+   "term": "hold off",
+   "meaning": "to wait, to not do something yet",
+   "example": "Let's hold off on buying a new car."
+  },
+  {
+   "term": "urge",
+   "meaning": "to ask someone strongly to do something",
+   "example": "Doctors urge people to sleep more."
+  },
+  {
+   "term": "roll out",
+   "meaning": "to bring out something new, step by step",
+   "example": "The app will roll out the update next week."
+  }
+ ],
+ "moreFromEmily": [
+  {
+   "kind": "word",
+   "word": "regulator",
+   "stress": "REG-yuh-lay-ter",
+   "meaning": "a group or office that makes and checks rules",
+   "example": "Food regulators check that restaurants are clean.",
+   "sentence": "D5"
+  },
+  {
+   "kind": "word",
+   "word": "rename",
+   "stress": "ree-NAYM",
+   "meaning": "to give something a new name",
+   "example": "They renamed the street after a famous singer.",
+   "sentence": "D6"
+  },
+  {
+   "kind": "word",
+   "word": "formal",
+   "stress": "FOR-mul",
+   "meaning": "official, done in the proper way",
+   "example": "We got a formal letter from the bank.",
+   "sentence": "D10"
+  },
+  {
+   "kind": "word",
+   "word": "much of",
+   "stress": "MUCH uv",
+   "meaning": "a large part of",
+   "example": "I spent much of the day cleaning.",
+   "sentence": "D4"
+  },
+  {
+   "kind": "linking",
+   "phrase": "at any moment",
+   "soundsLike": "a-DEN-ee-MOH-ment",
+   "sentence": "D5",
+   "note": "At joins any; the T becomes a quick D-like sound."
+  },
+  {
+   "kind": "linking",
+   "phrase": "approving it",
+   "soundsLike": "uh-PROO-ving-it",
+   "sentence": "D9",
+   "note": "The -ing and it join into one smooth sound."
+  }
+ ]
+}
