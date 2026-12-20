@@ -1,0 +1,684 @@
+{
+ "code": "CTNE 022",
+ "episode": 22,
+ "newsDate": "2026-12-18",
+ "publishDate": "2026-12-21",
+ "title": "Japan's Rates Hit a 31-Year High",
+ "field": "Economy & Business",
+ "reporter": "David Chen",
+ "youtubeId": "LoaoVnQZWmU",
+ "thumbnail": "C022_thumb.jpg",
+ "worksheetUrl": "",
+ "sentences": [
+  {
+   "id": "D1",
+   "text": "Japan's central bank has raised its key interest rate to the highest level in thirty-one years.",
+   "blanks": [
+    {
+     "index": 4,
+     "answer": "raised",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 7,
+     "answer": "interest",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 8,
+     "answer": "rate",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 11,
+     "answer": "highest",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 14,
+     "answer": "thirty-one",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 15,
+     "answer": "years",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'raised its' links: RAYZ-dits. 'thirty-one years' — listen for the number at the end.",
+   "audio": "C022_D01.mp3"
+  },
+  {
+   "id": "D2",
+   "text": "It was a split decision, and the new rate takes effect on Monday. CTNE's David Chen explains.",
+   "blanks": [
+    {
+     "index": 3,
+     "answer": "split",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 4,
+     "answer": "decision",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 9,
+     "answer": "takes",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 10,
+     "answer": "effect",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'split decision' runs together: SPLIT-di-SIZH-un. 'takes effect' links: TAYK-si-FEKT.",
+   "audio": "C022_D02.mp3"
+  },
+  {
+   "id": "D3",
+   "text": "The Bank of Japan has raised its key interest rate to 1.5 percent, its highest level in thirty-one years.",
+   "blanks": [
+    {
+     "index": 4,
+     "answer": "has",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 5,
+     "answer": "raised",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "key",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 8,
+     "answer": "interest",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 9,
+     "answer": "rate",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "1.5",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 12,
+     "answer": "percent",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 14,
+     "answer": "highest",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 17,
+     "answer": "thirty-one",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'has raised' is quick: uz-RAYZD. 'one point five percent' — the number comes fast.",
+   "audio": "C022_D03.mp3"
+  },
+  {
+   "id": "D4",
+   "text": "It was the bank's third rate hike this year, a move that markets had largely priced in well ahead of the decision.",
+   "blanks": [
+    {
+     "index": 4,
+     "answer": "third",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 6,
+     "answer": "hike",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "move",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 13,
+     "answer": "had",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 14,
+     "answer": "largely",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 15,
+     "answer": "priced",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 16,
+     "answer": "in",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 18,
+     "answer": "ahead",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 19,
+     "answer": "of",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 21,
+     "answer": "decision",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'priced in' joins: PRYST-in. 'ahead of the' blurs: uh-HED-uv-thuh.",
+   "audio": "C022_D04.mp3"
+  },
+  {
+   "id": "D5",
+   "text": "But two board members voted to hold rates, saying the bank should first wait to see how earlier hikes play out.",
+   "blanks": [
+    {
+     "index": 2,
+     "answer": "board",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 4,
+     "answer": "voted",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 6,
+     "answer": "hold",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 8,
+     "answer": "saying",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "should",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 13,
+     "answer": "wait",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 17,
+     "answer": "earlier",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 18,
+     "answer": "hikes",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 19,
+     "answer": "play",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 20,
+     "answer": "out",
+     "type": "vocab",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'hold rates' — the D almost disappears: HOHL-RAYTS. 'play out' links: PLAY-yowt.",
+   "audio": "C022_D05.mp3"
+  },
+  {
+   "id": "D6",
+   "text": "Savers, on the other hand, may finally earn a little more on the money they keep in the bank.",
+   "blanks": [
+    {
+     "index": 0,
+     "answer": "Savers",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 3,
+     "answer": "other",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 4,
+     "answer": "hand",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 7,
+     "answer": "earn",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 15,
+     "answer": "keep",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'on the other hand' flows: on-thee-UH-ther-HAND. 'keep in' links: KEE-pin.",
+   "audio": "C022_D06.mp3"
+  },
+  {
+   "id": "D7",
+   "text": "The hike is meant to rein in inflation, but higher borrowing costs could also weigh on households with home loans.",
+   "blanks": [
+    {
+     "index": 5,
+     "answer": "rein",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 6,
+     "answer": "in",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "inflation",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 9,
+     "answer": "higher",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "borrowing",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "costs",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 14,
+     "answer": "weigh",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 15,
+     "answer": "on",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 16,
+     "answer": "households",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 19,
+     "answer": "loans",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'rein in' sounds like RAY-nin. 'weigh on' links: WAY-yon.",
+   "audio": "C022_D07.mp3"
+  },
+  {
+   "id": "D8",
+   "text": "The bank signaled it would keep tightening policy, though its governor wouldn't say when the next hike might come.",
+   "blanks": [
+    {
+     "index": 2,
+     "answer": "signaled",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 4,
+     "answer": "would",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 5,
+     "answer": "keep",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 6,
+     "answer": "tightening",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "governor",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 11,
+     "answer": "wouldn't",
+     "type": "contraction",
+     "inVideo": true
+    },
+    {
+     "index": 12,
+     "answer": "say",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 16,
+     "answer": "hike",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 17,
+     "answer": "might",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 18,
+     "answer": "come",
+     "type": "vocab",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'signaled it would' runs together: SIG-nul-dit-wud. 'wouldn't say' is quick: WUD-n-SAY.",
+   "audio": "C022_D08.mp3"
+  },
+  {
+   "id": "D9",
+   "text": "The yen barely moved after the decision and stayed near its weakest level in months.",
+   "blanks": [
+    {
+     "index": 2,
+     "answer": "barely",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 3,
+     "answer": "moved",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 8,
+     "answer": "stayed",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 11,
+     "answer": "weakest",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 14,
+     "answer": "months",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'barely moved' — stress on BAIR. 'weakest level' blurs: WEE-kes-LEV-ul.",
+   "audio": "C022_D09.mp3"
+  },
+  {
+   "id": "D10",
+   "text": "Investors in the U.S. and around the world are watching the flow of money built on years of cheap yen.",
+   "blanks": [
+    {
+     "index": 0,
+     "answer": "Investors",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 5,
+     "answer": "around",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "world",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 8,
+     "answer": "are",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 9,
+     "answer": "watching",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "flow",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 13,
+     "answer": "money",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 14,
+     "answer": "built",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 15,
+     "answer": "on",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 18,
+     "answer": "cheap",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "Long subject first — wait for 'are watching'. 'built on' links: BIL-ton.",
+   "audio": "C022_D10.mp3"
+  }
+ ],
+ "vocab": [
+  {
+   "term": "key interest rate",
+   "meaning": "the main interest rate a central bank sets",
+   "example": "The key interest rate affects loans and savings."
+  },
+  {
+   "term": "rate hike",
+   "meaning": "a rise in interest rates",
+   "example": "A rate hike can make loans cost more."
+  },
+  {
+   "term": "price in",
+   "meaning": "to expect something early, so prices already show it",
+   "example": "The market had priced in the news, so prices barely moved."
+  },
+  {
+   "term": "well ahead of",
+   "meaning": "long before",
+   "example": "We arrived well ahead of the meeting."
+  },
+  {
+   "term": "board member",
+   "meaning": "a person on the group that makes a company's or bank's big decisions",
+   "example": "Two board members voted no."
+  },
+  {
+   "term": "hold rates",
+   "meaning": "to keep interest rates the same",
+   "example": "The bank decided to hold rates this month."
+  },
+  {
+   "term": "play out",
+   "meaning": "to happen and show results over time",
+   "example": "Let's see how the new plan plays out."
+  },
+  {
+   "term": "split decision",
+   "meaning": "a decision where not everyone agrees",
+   "example": "The judges made a split decision."
+  },
+  {
+   "term": "take effect",
+   "meaning": "to start working, to start applying",
+   "example": "The new rule takes effect next week."
+  },
+  {
+   "term": "rein in",
+   "meaning": "to control something and stop it growing too fast",
+   "example": "I need to rein in my spending this month."
+  },
+  {
+   "term": "borrowing costs",
+   "meaning": "the money you pay to borrow money",
+   "example": "Higher borrowing costs make home loans harder to pay."
+  },
+  {
+   "term": "weigh on",
+   "meaning": "to be a heavy load or worry for someone",
+   "example": "The long project weighed on the whole team."
+  },
+  {
+   "term": "household",
+   "meaning": "the people who live together in one home",
+   "example": "Many households pay a monthly loan."
+  },
+  {
+   "term": "tighten policy",
+   "meaning": "to make money harder and more expensive to borrow",
+   "example": "Banks tighten policy to slow price rises."
+  },
+  {
+   "term": "signal",
+   "meaning": "to show what you plan to do",
+   "example": "The company signaled it would hire more people."
+  },
+  {
+   "term": "barely",
+   "meaning": "almost not",
+   "example": "I barely slept last night."
+  }
+ ],
+ "moreFromEmily": [
+  {
+   "kind": "word",
+   "word": "split decision",
+   "stress": "SPLIT di-SIZH-un",
+   "meaning": "a decision where not everyone agrees",
+   "example": "The vote was a split decision, seven to two.",
+   "sentence": "D2"
+  },
+  {
+   "kind": "word",
+   "word": "take effect",
+   "stress": "TAYK i-FEKT",
+   "meaning": "to start working, to start applying",
+   "example": "The new rate takes effect on Monday.",
+   "sentence": "D2"
+  },
+  {
+   "kind": "word",
+   "word": "barely",
+   "stress": "BAIR-lee",
+   "meaning": "almost not",
+   "example": "The yen barely moved after the news.",
+   "sentence": "D9"
+  },
+  {
+   "kind": "word",
+   "word": "a move",
+   "stress": "uh MOOV",
+   "meaning": "an action or step someone takes — here, the rate hike",
+   "example": "Raising prices was a bold move.",
+   "sentence": "D4"
+  }
+ ]
+}
