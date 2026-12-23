@@ -1,0 +1,700 @@
+{
+ "code": "CTNE 023",
+ "episode": 23,
+ "newsDate": "2026-12-22",
+ "publishDate": "2026-12-23",
+ "title": "Flying Home for Christmas? So Is a Storm",
+ "field": "Environment & Weather",
+ "reporter": "Ben Carter",
+ "youtubeId": "hoMTi1-FjO0",
+ "thumbnail": "C023_thumb.jpg",
+ "worksheetUrl": "",
+ "sentences": [
+  {
+   "id": "D1",
+   "text": "Christmas travelers in the United States are facing a crowded sky and a cross-country storm.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "travelers",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 7,
+     "answer": "facing",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 9,
+     "answer": "crowded",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 10,
+     "answer": "sky",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 13,
+     "answer": "cross-country",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 14,
+     "answer": "storm",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'facing a' links: FAY-sing-uh. 'cross-country storm' — one long noun, stress on CROSS.",
+   "audio": "C023_D01.mp3"
+  },
+  {
+   "id": "D2",
+   "text": "With millions on the move and bad weather moving with them, CTNE's Ben Carter explains.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "millions",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 4,
+     "answer": "move",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 7,
+     "answer": "weather",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 8,
+     "answer": "moving",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 14,
+     "answer": "explains",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'on the move' runs together: on-thuh-MOOV. 'with them' is quick: WITH-um.",
+   "audio": "C023_D02.mp3"
+  },
+  {
+   "id": "D3",
+   "text": "This could be the busiest Christmas America's skies have seen in twenty years, but a powerful storm is making the trip, too.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "could",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 4,
+     "answer": "busiest",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "skies",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 9,
+     "answer": "seen",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "twenty",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 15,
+     "answer": "powerful",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 16,
+     "answer": "storm",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 18,
+     "answer": "making",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 20,
+     "answer": "trip",
+     "type": "vocab",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'could be the' is light and fast: kud-bee-thuh. 'making the trip' — stress on TRIP.",
+   "audio": "C023_D03.mp3"
+  },
+  {
+   "id": "D4",
+   "text": "Federal officials expect flights to peak on Wednesday, with nearly fifty thousand in a single day.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "officials",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 2,
+     "answer": "expect",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 3,
+     "answer": "flights",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 5,
+     "answer": "peak",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 9,
+     "answer": "nearly",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "fifty",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "thousand",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 14,
+     "answer": "single",
+     "type": "vocab",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'flights to peak' — the TO is tiny: FLITES-tuh-PEEK. 'in a' links: IN-uh.",
+   "audio": "C023_D04.mp3"
+  },
+  {
+   "id": "D5",
+   "text": "Sunday's snow and ice forced a ground stop in Seattle, with over five hundred flights canceled and travelers stranded at the airport.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "snow",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 3,
+     "answer": "ice",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 4,
+     "answer": "forced",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 6,
+     "answer": "ground",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "stop",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "over",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 13,
+     "answer": "hundred",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 15,
+     "answer": "canceled",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 17,
+     "answer": "travelers",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 18,
+     "answer": "stranded",
+     "type": "vocab",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'forced a' links: FOR-stuh. 'ground stop' — the D almost disappears: GROUN-stop.",
+   "audio": "C023_D05.mp3"
+  },
+  {
+   "id": "D6",
+   "text": "Forecasters say the storm could bring heavy snow to the upper Midwest and strong thunderstorms to parts of the South.",
+   "blanks": [
+    {
+     "index": 0,
+     "answer": "Forecasters",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 4,
+     "answer": "could",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 6,
+     "answer": "heavy",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 7,
+     "answer": "snow",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 10,
+     "answer": "upper",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 13,
+     "answer": "strong",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 14,
+     "answer": "thunderstorms",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'could bring' is quick: kud-BRING. 'parts of the' blurs: PART-suv-thuh.",
+   "audio": "C023_D06.mp3"
+  },
+  {
+   "id": "D7",
+   "text": "Now the storm is heading east, and travelers in Chicago and Atlanta should brace for delays on Wednesday.",
+   "blanks": [
+    {
+     "index": 2,
+     "answer": "storm",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 4,
+     "answer": "heading",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 5,
+     "answer": "east",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "travelers",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 12,
+     "answer": "should",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 13,
+     "answer": "brace",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 14,
+     "answer": "for",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 15,
+     "answer": "delays",
+     "type": "vocab",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'should brace for' — stress on BRACE, FOR is short: shud-BRAY-sfur.",
+   "audio": "C023_D07.mp3"
+  },
+  {
+   "id": "D8",
+   "text": "By Christmas Eve, heavy rain and strong winds could snarl travel from Washington to Boston.",
+   "blanks": [
+    {
+     "index": 3,
+     "answer": "heavy",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 4,
+     "answer": "rain",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 6,
+     "answer": "strong",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "winds",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 8,
+     "answer": "could",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 9,
+     "answer": "snarl",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "travel",
+     "type": "vocab",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'rain and' links: RAY-nun. 'snarl travel' — hold the L: SNAR-ul TRAV-ul.",
+   "audio": "C023_D08.mp3"
+  },
+  {
+   "id": "D9",
+   "text": "American Airlines is already waiving change fees, letting some passengers at a dozen eastern airports move their trips.",
+   "blanks": [
+    {
+     "index": 4,
+     "answer": "waiving",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 5,
+     "answer": "change",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 6,
+     "answer": "fees",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 7,
+     "answer": "letting",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 9,
+     "answer": "passengers",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 12,
+     "answer": "dozen",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 13,
+     "answer": "eastern",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 15,
+     "answer": "move",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 17,
+     "answer": "trips",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'letting some' is light: LED-ing-sum. 'at a dozen' links: uh-tuh-DUH-zen.",
+   "audio": "C023_D09.mp3"
+  },
+  {
+   "id": "D10",
+   "text": "And in New York on Christmas Eve, anyone dreaming of snow may step off the plane into what feels like spring.",
+   "blanks": [
+    {
+     "index": 7,
+     "answer": "anyone",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 8,
+     "answer": "dreaming",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "snow",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 12,
+     "answer": "step",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 13,
+     "answer": "off",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 15,
+     "answer": "plane",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 17,
+     "answer": "what",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 18,
+     "answer": "feels",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 19,
+     "answer": "like",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 20,
+     "answer": "spring",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'dreaming of' links: DREE-ming-uv. 'step off' links: STEH-poff.",
+   "audio": "C023_D10.mp3"
+  }
+ ],
+ "vocab": [
+  {
+   "term": "ground stop",
+   "meaning": "an order for planes to wait on the ground before they take off",
+   "example": "A ground stop kept our plane at the gate for an hour."
+  },
+  {
+   "term": "brace for",
+   "meaning": "to get ready for something hard",
+   "example": "Shops are bracing for a busy weekend."
+  },
+  {
+   "term": "snarl",
+   "meaning": "to tangle things up, so nothing moves well",
+   "example": "An accident snarled traffic downtown."
+  },
+  {
+   "term": "stranded",
+   "meaning": "stuck somewhere, with no way to leave",
+   "example": "We were stranded at the station after the last train."
+  },
+  {
+   "term": "peak",
+   "meaning": "to reach the highest number or level",
+   "example": "Hotel prices usually peak in August."
+  },
+  {
+   "term": "make the trip",
+   "meaning": "to travel somewhere, to go",
+   "example": "Not everyone could make the trip this year."
+  },
+  {
+   "term": "cross-country",
+   "meaning": "going from one side of a country to the other",
+   "example": "They took a cross-country train."
+  },
+  {
+   "term": "on the move",
+   "meaning": "traveling or going from place to place",
+   "example": "My sister is always on the move."
+  },
+  {
+   "term": "nearly",
+   "meaning": "almost, a little less than",
+   "example": "Nearly fifty people came to the party."
+  },
+  {
+   "term": "head east",
+   "meaning": "to go toward the east",
+   "example": "The bus heads east from here."
+  },
+  {
+   "term": "waive",
+   "meaning": "to say someone does not have to pay or follow a rule",
+   "example": "The bank waived the fee for new customers."
+  },
+  {
+   "term": "change fee",
+   "meaning": "money you pay to change your ticket",
+   "example": "This ticket has no change fee."
+  },
+  {
+   "term": "a dozen",
+   "meaning": "twelve",
+   "example": "I bought a dozen eggs."
+  },
+  {
+   "term": "dream of",
+   "meaning": "to wish for something very much",
+   "example": "She dreams of living by the sea."
+  },
+  {
+   "term": "step off",
+   "meaning": "to get out of a plane, train or bus",
+   "example": "Be careful when you step off the train."
+  },
+  {
+   "term": "upper Midwest",
+   "meaning": "the northern part of the middle of the U.S., such as Minnesota and Wisconsin",
+   "example": "Winters are long in the upper Midwest."
+  }
+ ],
+ "moreFromEmily": [
+  {
+   "kind": "word",
+   "word": "waive",
+   "stress": "WAYV",
+   "meaning": "to say someone does not have to pay — it sounds just like 'wave'",
+   "example": "The hotel waived the late fee.",
+   "sentence": "D9"
+  },
+  {
+   "kind": "word",
+   "word": "change fee",
+   "stress": "CHAYNJ fee",
+   "meaning": "money you pay to change your ticket",
+   "example": "I paid a change fee to fly a day later.",
+   "sentence": "D9"
+  },
+  {
+   "kind": "word",
+   "word": "on the move",
+   "stress": "on thuh MOOV",
+   "meaning": "traveling, going from place to place",
+   "example": "Millions of people are on the move this week.",
+   "sentence": "D2"
+  },
+  {
+   "kind": "word",
+   "word": "cross-country",
+   "stress": "KRAWS KUN-tree",
+   "meaning": "from one side of a country to the other",
+   "example": "It was a long cross-country drive.",
+   "sentence": "D1"
+  },
+  {
+   "kind": "word",
+   "word": "upper Midwest",
+   "stress": "UP-er mid-WEST",
+   "meaning": "the northern part of the middle of the U.S.",
+   "example": "Snow is common in the upper Midwest.",
+   "sentence": "D6"
+  },
+  {
+   "kind": "word",
+   "word": "let",
+   "stress": "LET",
+   "meaning": "to make something possible for someone — here, 'letting passengers move their trips'",
+   "example": "The app lets you change your seat.",
+   "sentence": "D9"
+  }
+ ]
+}
