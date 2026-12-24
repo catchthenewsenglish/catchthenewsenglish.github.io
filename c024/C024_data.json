@@ -1,0 +1,712 @@
+{
+ "code": "CTNE 024",
+ "episode": 24,
+ "newsDate": "2026-12-22",
+ "publishDate": "2026-12-25",
+ "title": "SpaceX Catches a Whole Starship",
+ "field": "Science & Tech",
+ "reporter": "Sarah Jenkins",
+ "youtubeId": "i8o_fuwZJTo",
+ "thumbnail": "C024_thumb.jpg",
+ "worksheetUrl": "",
+ "sentences": [
+  {
+   "id": "D1",
+   "text": "A giant rocket has gone to orbit and come back whole, caught in midair by its own launch tower in Texas.",
+   "blanks": [
+    {
+     "index": 2,
+     "answer": "rocket",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 6,
+     "answer": "orbit",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 10,
+     "answer": "whole",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 11,
+     "answer": "caught",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 13,
+     "answer": "midair",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 18,
+     "answer": "tower",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'gone to orbit' links: gawn-tuh-OR-bit. 'come back whole' — stress on WHOLE.",
+   "audio": "C024_D01.mp3"
+  },
+  {
+   "id": "D2",
+   "text": "But catching a rocket is one thing, and flying it again is another. CTNE's Sarah Jenkins explains.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "catching",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 6,
+     "answer": "thing",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 8,
+     "answer": "flying",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 12,
+     "answer": "another",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 16,
+     "answer": "explains",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'is one thing' links: iz-WUN-thing. 'flying it again' runs together: FLY-ing-it-uh-GEN.",
+   "audio": "C024_D02.mp3"
+  },
+  {
+   "id": "D3",
+   "text": "Both halves of SpaceX's giant Starship rocket are back home in one piece, a first for any orbital rocket.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "halves",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 4,
+     "answer": "giant",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 8,
+     "answer": "back",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 9,
+     "answer": "home",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 10,
+     "answer": "in",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "one",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 12,
+     "answer": "piece",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 14,
+     "answer": "first",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 17,
+     "answer": "orbital",
+     "type": "vocab",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'in one piece' is one group: in-wun-PEES. 'a first for any' — stress on FIRST.",
+   "audio": "C024_D03.mp3"
+  },
+  {
+   "id": "D4",
+   "text": "Less than seven minutes after Monday's launch, the booster, or lower half, dropped back down into the tower's giant mechanical arms.",
+   "blanks": [
+    {
+     "index": 2,
+     "answer": "seven",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 3,
+     "answer": "minutes",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 5,
+     "answer": "Monday's",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 6,
+     "answer": "launch",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 8,
+     "answer": "booster",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 10,
+     "answer": "lower",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "half",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 12,
+     "answer": "dropped",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 19,
+     "answer": "mechanical",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 20,
+     "answer": "arms",
+     "type": "vocab",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'less than seven' — THAN is short: less-thun-SEH-vun. 'dropped back' — the T almost disappears: DROP-back.",
+   "audio": "C024_D04.mp3"
+  },
+  {
+   "id": "D5",
+   "text": "On Tuesday, after nearly a day in orbit, the upper half, the ship, was plucked from the air by the same tower.",
+   "blanks": [
+    {
+     "index": 3,
+     "answer": "nearly",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 5,
+     "answer": "day",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "orbit",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 9,
+     "answer": "upper",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "half",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 12,
+     "answer": "ship",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 14,
+     "answer": "plucked",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 17,
+     "answer": "air",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 20,
+     "answer": "same",
+     "type": "vocab",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'after nearly a day in orbit' links: NEER-lee-uh-day-in-OR-bit. 'plucked from' — the D almost disappears: PLUK-frum.",
+   "audio": "C024_D05.mp3"
+  },
+  {
+   "id": "D6",
+   "text": "Before heading home, the ship also dropped off twenty-four internet satellites.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "heading",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 2,
+     "answer": "home",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 6,
+     "answer": "dropped",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 7,
+     "answer": "off",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 8,
+     "answer": "twenty-four",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 9,
+     "answer": "internet",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 10,
+     "answer": "satellites",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'dropped off' links: DROP-tawf. 'before heading home' — stress on HOME.",
+   "audio": "C024_D06.mp3"
+  },
+  {
+   "id": "D7",
+   "text": "Some boosters already land and fly again, but getting the whole rocket back was something no one had pulled off.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "boosters",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 2,
+     "answer": "already",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 3,
+     "answer": "land",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 5,
+     "answer": "fly",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 8,
+     "answer": "getting",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "whole",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "rocket",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 14,
+     "answer": "something",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 18,
+     "answer": "pulled",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 19,
+     "answer": "off",
+     "type": "vocab",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'land and fly' links: LAN-dun-fly. 'pulled off' links: POOL-dawf.",
+   "audio": "C024_D07.mp3"
+  },
+  {
+   "id": "D8",
+   "text": "The next hurdle is reuse: SpaceX has caught two of these ships, but has yet to fly one again.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "next",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 2,
+     "answer": "hurdle",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 4,
+     "answer": "reuse",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 7,
+     "answer": "caught",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "ships",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 13,
+     "answer": "has",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 14,
+     "answer": "yet",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 16,
+     "answer": "fly",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 18,
+     "answer": "again",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'has caught two of these' — OF is tiny: TOO-uh-theez. 'has yet to' — haz-YET-tuh.",
+   "audio": "C024_D08.mp3"
+  },
+  {
+   "id": "D9",
+   "text": "Two older boosters have flown again, but neither half of the newest version has done that yet.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "older",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 2,
+     "answer": "boosters",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 4,
+     "answer": "flown",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 7,
+     "answer": "neither",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 8,
+     "answer": "half",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 11,
+     "answer": "newest",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 12,
+     "answer": "version",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'have flown again' links: FLOH-nuh-gen. 'neither half of the' — HAFF-uh-thuh.",
+   "audio": "C024_D09.mp3"
+  },
+  {
+   "id": "D10",
+   "text": "Next year, SpaceX plans to refuel a ship in space, a key step before it can land astronauts on the moon.",
+   "blanks": [
+    {
+     "index": 3,
+     "answer": "plans",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 5,
+     "answer": "refuel",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "ship",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 9,
+     "answer": "space",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 11,
+     "answer": "key",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 12,
+     "answer": "step",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 16,
+     "answer": "land",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 17,
+     "answer": "astronauts",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 20,
+     "answer": "moon",
+     "type": "vocab",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'plans to refuel' — TO is tiny: planz-tuh-ree-FYOOL. 'before it can' is quick: buh-FOR-it-kun.",
+   "audio": "C024_D10.mp3"
+  }
+ ],
+ "vocab": [
+  {
+   "term": "in one piece",
+   "meaning": "safe, with nothing broken",
+   "example": "The vase arrived in one piece."
+  },
+  {
+   "term": "pluck",
+   "meaning": "to pull or pick up with one quick move",
+   "example": "He plucked an apple from the tree."
+  },
+  {
+   "term": "pull off",
+   "meaning": "to do something very hard, and make it work",
+   "example": "It was a big show, but the kids pulled it off."
+  },
+  {
+   "term": "a first",
+   "meaning": "something that has never happened before",
+   "example": "A woman leading the team is a first for the club."
+  },
+  {
+   "term": "orbit",
+   "meaning": "the path something takes around the Earth or another planet",
+   "example": "The Moon is in orbit around the Earth."
+  },
+  {
+   "term": "booster",
+   "meaning": "the lower part of a rocket, which gives it the first big push",
+   "example": "The booster falls away after a few minutes."
+  },
+  {
+   "term": "mechanical",
+   "meaning": "worked by a machine",
+   "example": "The door has a mechanical lock."
+  },
+  {
+   "term": "launch tower",
+   "meaning": "the tall tower that stands next to a rocket",
+   "example": "The rocket stood by its launch tower."
+  },
+  {
+   "term": "whole",
+   "meaning": "complete, with no part missing",
+   "example": "She ate the whole cake."
+  },
+  {
+   "term": "hurdle",
+   "meaning": "a problem you have to get over",
+   "example": "Money was the biggest hurdle."
+  },
+  {
+   "term": "reuse",
+   "meaning": "using something again",
+   "example": "The box is strong enough for reuse."
+  },
+  {
+   "term": "have yet to",
+   "meaning": "to not have done something so far",
+   "example": "I have yet to meet my new boss."
+  },
+  {
+   "term": "refuel",
+   "meaning": "to fill something with fuel again",
+   "example": "The plane stopped to refuel."
+  },
+  {
+   "term": "key step",
+   "meaning": "something important that must happen first",
+   "example": "Practice is a key step."
+  },
+  {
+   "term": "drop off",
+   "meaning": "to take something to a place and leave it there",
+   "example": "I dropped off the package this morning."
+  },
+  {
+   "term": "astronaut",
+   "meaning": "a person who travels into space",
+   "example": "The astronauts slept on the ship."
+  }
+ ],
+ "moreFromEmily": [
+  {
+   "kind": "word",
+   "word": "a first",
+   "stress": "uh FURST",
+   "meaning": "something that never happened before. Say 'the first' when you name the thing: the first day, the first rocket",
+   "example": "Snow in April? That's a first for our town.",
+   "sentence": "D3"
+  },
+  {
+   "kind": "word",
+   "word": "drop off",
+   "stress": "drop AWF",
+   "meaning": "to take something to a place and leave it there",
+   "example": "Can you drop me off at the station?",
+   "sentence": "D6"
+  },
+  {
+   "kind": "word",
+   "word": "in midair",
+   "stress": "in mid-AIR",
+   "meaning": "up in the air, not touching the ground",
+   "example": "The dog caught the ball in midair.",
+   "sentence": "D1"
+  },
+  {
+   "kind": "word",
+   "word": "one thing ... another",
+   "stress": "WUN thing ... uh-NUH-ther",
+   "meaning": "a way to say two things are very different",
+   "example": "Buying a guitar is one thing. Playing it is another.",
+   "sentence": "D2"
+  },
+  {
+   "kind": "word",
+   "word": "neither",
+   "stress": "NEE-ther",
+   "meaning": "not one, and not the other",
+   "example": "Neither shop was open.",
+   "sentence": "D9"
+  },
+  {
+   "kind": "word",
+   "word": "have yet to",
+   "stress": "hav YET tuh",
+   "meaning": "to not have done something so far",
+   "example": "They have yet to answer my email.",
+   "sentence": "D8"
+  }
+ ]
+}
