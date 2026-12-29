@@ -1,0 +1,730 @@
+{
+ "code": "CTNE 025",
+ "episode": 25,
+ "newsDate": "2026-12-29",
+ "publishDate": "2026-12-29",
+ "title": "Frankenstein: Free After 95 Years",
+ "field": "Society & Life",
+ "reporter": "Sofia Park",
+ "youtubeId": "rn83DjFv4Ao",
+ "thumbnail": "C025_thumb.jpg",
+ "worksheetUrl": "",
+ "sentences": [
+  {
+   "id": "D1",
+   "text": "A classic monster movie from 1931 goes free in America on January 1.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "classic",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 2,
+     "answer": "monster",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 6,
+     "answer": "goes",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 7,
+     "answer": "free",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'goes free in America' links: goz-FREE-in-uh-MER-i-kuh. 'classic monster' — the C and M touch: KLA-sik-MON-ster.",
+   "audio": "C025_D01.mp3"
+  },
+  {
+   "id": "D2",
+   "text": "But going free doesn't mean there are no rules. CTNE's Sofia Park explains.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "going",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 4,
+     "answer": "mean",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 8,
+     "answer": "rules",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 12,
+     "answer": "explains",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'there are no rules' is quick: ther-er-noh-ROOLZ. 'doesn't mean' — the T almost disappears: DUZ-n-meen.",
+   "audio": "C025_D02.mp3"
+  },
+  {
+   "id": "D3",
+   "text": "On January 1, one of Hollywood's most famous monster movies goes free, as the U.S. copyright on the 1931 film Frankenstein expires.",
+   "blanks": [
+    {
+     "index": 6,
+     "answer": "most",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "famous",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 8,
+     "answer": "monster",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 9,
+     "answer": "movies",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "goes",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "free",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 15,
+     "answer": "copyright",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 19,
+     "answer": "film",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 21,
+     "answer": "expires",
+     "type": "vocab",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'one of' links: WUN-uv. 'most famous' — the T almost disappears: mohs-FAY-mus.",
+   "audio": "C025_D03.mp3"
+  },
+  {
+   "id": "D4",
+   "text": "Under American law, films from that era are protected for 95 years, and Frankenstein's time runs out at the end of 2026.",
+   "blanks": [
+    {
+     "index": 3,
+     "answer": "films",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 4,
+     "answer": "from",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 5,
+     "answer": "that",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 6,
+     "answer": "era",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 8,
+     "answer": "protected",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "95",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 11,
+     "answer": "years",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 14,
+     "answer": "time",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 15,
+     "answer": "runs",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 16,
+     "answer": "out",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 19,
+     "answer": "end",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'runs out at the end' links: runz-OW-dut-thee-END. 'for' is tiny: fer.",
+   "audio": "C025_D04.mp3"
+  },
+  {
+   "id": "D5",
+   "text": "From then on, the original is up for grabs, and anyone in America can generally copy, screen, or remake it.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "then",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 2,
+     "answer": "on",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 4,
+     "answer": "original",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 6,
+     "answer": "up",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "for",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 8,
+     "answer": "grabs",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "anyone",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 14,
+     "answer": "generally",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 15,
+     "answer": "copy",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 16,
+     "answer": "screen",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 18,
+     "answer": "remake",
+     "type": "vocab",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'up for grabs' — FOR is tiny: up-fer-GRABZ. 'remake it' links: ree-MAY-kit.",
+   "audio": "C025_D05.mp3"
+  },
+  {
+   "id": "D6",
+   "text": "The movie Dracula, also from 1931, enters the public domain the same day, meaning no one owns the copyright.",
+   "blanks": [
+    {
+     "index": 6,
+     "answer": "enters",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 8,
+     "answer": "public",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 9,
+     "answer": "domain",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 11,
+     "answer": "same",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 12,
+     "answer": "day",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 13,
+     "answer": "meaning",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 16,
+     "answer": "owns",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'enters the public domain' — stress on PUB and MAIN. 'no one owns' links: NOH-wun-OHNZ.",
+   "audio": "C025_D06.mp3"
+  },
+  {
+   "id": "D7",
+   "text": "The novel behind Frankenstein, though, has long been fair game: Mary Shelley's book dates back to 1818.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "novel",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 2,
+     "answer": "behind",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 4,
+     "answer": "though",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 6,
+     "answer": "long",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "been",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 8,
+     "answer": "fair",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 9,
+     "answer": "game",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 12,
+     "answer": "book",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 13,
+     "answer": "dates",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 14,
+     "answer": "back",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 15,
+     "answer": "to",
+     "type": "function",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'has long been' — BEEN is short: bin. 'dates back to' — TO is tiny: dayts-BAK-tuh.",
+   "audio": "C025_D07.mp3"
+  },
+  {
+   "id": "D8",
+   "text": "But much of what later films added remains off limits, and the rules vary from country to country.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "much",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 3,
+     "answer": "what",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 5,
+     "answer": "films",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 6,
+     "answer": "added",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "remains",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 8,
+     "answer": "off",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 9,
+     "answer": "limits",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 12,
+     "answer": "rules",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 13,
+     "answer": "vary",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 15,
+     "answer": "country",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 17,
+     "answer": "country",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'much of what' links: MUCH-uv-wut. 'off limits' — stress on LIM: off-LIM-its.",
+   "audio": "C025_D08.mp3"
+  },
+  {
+   "id": "D9",
+   "text": "Names and designs used as brands may still be protected by trademark law, which works differently from copyright.",
+   "blanks": [
+    {
+     "index": 0,
+     "answer": "Names",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 2,
+     "answer": "designs",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 5,
+     "answer": "brands",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 7,
+     "answer": "still",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 9,
+     "answer": "protected",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 11,
+     "answer": "trademark",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 14,
+     "answer": "works",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 15,
+     "answer": "differently",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'used as' links: YOOZ-daz. 'may still be' is quick: may-STIL-bee.",
+   "audio": "C025_D09.mp3"
+  },
+  {
+   "id": "D10",
+   "text": "For storytellers, Frankenstein is only the beginning: every January 1, another year's worth of U.S. copyrights expires.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "storytellers",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 4,
+     "answer": "only",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 6,
+     "answer": "beginning",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "another",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 11,
+     "answer": "year's",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 12,
+     "answer": "worth",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 15,
+     "answer": "copyrights",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 16,
+     "answer": "expires",
+     "type": "vocab",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'year's worth of' — OF is tiny: yeerz-WUR-thuv. 'only the beginning' — stress on GIN.",
+   "audio": "C025_D10.mp3"
+  }
+ ],
+ "vocab": [
+  {
+   "term": "up for grabs",
+   "meaning": "free for anyone to try to get",
+   "example": "The last ticket is still up for grabs."
+  },
+  {
+   "term": "fair game",
+   "meaning": "okay for anyone to use or go after",
+   "example": "In this class, any question is fair game."
+  },
+  {
+   "term": "off limits",
+   "meaning": "not open to you; you must not go there or touch it",
+   "example": "The roof is off limits to guests."
+  },
+  {
+   "term": "expire",
+   "meaning": "to reach the end of the time allowed",
+   "example": "My passport expires in May."
+  },
+  {
+   "term": "run out",
+   "meaning": "to come to an end, with nothing left",
+   "example": "Our time ran out before the last question."
+  },
+  {
+   "term": "copyright",
+   "meaning": "the legal right to control who copies a work",
+   "example": "The writer holds the copyright on the book."
+  },
+  {
+   "term": "era",
+   "meaning": "a long period in history",
+   "example": "The photo is from another era."
+  },
+  {
+   "term": "protect",
+   "meaning": "to keep safe, here by law",
+   "example": "The law protects old buildings."
+  },
+  {
+   "term": "screen",
+   "meaning": "to show a movie to people",
+   "example": "The school will screen a film on Friday."
+  },
+  {
+   "term": "remake",
+   "meaning": "to make a new version of something old",
+   "example": "They want to remake a movie from the 1980s."
+  },
+  {
+   "term": "public domain",
+   "meaning": "works that no one owns the copyright on",
+   "example": "Shakespeare's plays are in the public domain."
+  },
+  {
+   "term": "date back to",
+   "meaning": "to have existed since a time in the past",
+   "example": "This bridge dates back to 1890."
+  },
+  {
+   "term": "vary",
+   "meaning": "to be different in different places or cases",
+   "example": "Prices vary from shop to shop."
+  },
+  {
+   "term": "trademark",
+   "meaning": "a name or design that legally belongs to a brand",
+   "example": "The logo is a trademark."
+  },
+  {
+   "term": "generally",
+   "meaning": "in most cases, but not always",
+   "example": "Buses are generally on time here."
+  },
+  {
+   "term": "a year's worth of",
+   "meaning": "the amount that fits in one year",
+   "example": "She saved a year's worth of photos."
+  }
+ ],
+ "moreFromEmily": [
+  {
+   "kind": "word",
+   "word": "screen",
+   "stress": "SKREEN",
+   "meaning": "as a verb, to show a movie to people",
+   "example": "The library screens old films on Sundays.",
+   "sentence": "D5"
+  },
+  {
+   "kind": "word",
+   "word": "from then on",
+   "stress": "frum THEN on",
+   "meaning": "starting at that time, and after it",
+   "example": "We met in June. From then on, we talked every day.",
+   "sentence": "D5"
+  },
+  {
+   "kind": "word",
+   "word": "enter the public domain",
+   "stress": "EN-ter the PUB-lik doh-MAIN",
+   "meaning": "to become free of copyright. No one owns it anymore",
+   "example": "The song will enter the public domain next year.",
+   "sentence": "D6"
+  },
+  {
+   "kind": "word",
+   "word": "though",
+   "stress": "THOH",
+   "meaning": "but. It can come in the middle or at the end",
+   "example": "The room is small. It's warm, though.",
+   "sentence": "D7"
+  },
+  {
+   "kind": "word",
+   "word": "vary from ... to ...",
+   "stress": "VAIR-ee frum ... tuh ...",
+   "meaning": "to be different in each one",
+   "example": "The menu varies from day to day.",
+   "sentence": "D8"
+  },
+  {
+   "kind": "word",
+   "word": "only the beginning",
+   "stress": "OHN-lee the bi-GIN-ing",
+   "meaning": "just the first part, with more to come",
+   "example": "One new store is only the beginning.",
+   "sentence": "D10"
+  }
+ ]
+}
