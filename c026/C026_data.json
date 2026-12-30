@@ -1,0 +1,431 @@
+{
+ "code": "CTNE 026",
+ "episode": 26,
+ "newsDate": "2026-12-29",
+ "publishDate": "2026-12-31",
+ "title": "El Niño Is Weakening. Will 2027 Be Cooler?",
+ "field": "Environment & Weather",
+ "reporter": "Ben Carter",
+ "youtubeId": "Kj4qLpHb4V0",
+ "thumbnail": "C026_thumb.jpg",
+ "worksheetUrl": "",
+ "sentences": [
+  {
+   "id": "D1",
+   "text": "The strongest El Niño since records began in 1950 is about to reach its peak, the U.N. weather agency says.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "strongest",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 5,
+     "answer": "records",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 6,
+     "answer": "began",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "about",
+     "type": "linking",
+     "inVideo": false
+    },
+    {
+     "index": 12,
+     "answer": "reach",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 14,
+     "answer": "peak",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 18,
+     "answer": "agency",
+     "type": "vocab",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'is about to reach' runs together: iz-uh-BOUT-tuh-REECH. 'records began' — stress on REC and GAN.",
+   "audio": "C026_D01.mp3"
+  },
+  {
+   "id": "D2",
+   "text": "The agency expects the peak in January, after which El Niño should stay very strong for about three months and only then begin to ease off.",
+   "blanks": [
+    {
+     "index": 2,
+     "answer": "expects",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 6,
+     "answer": "January",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 12,
+     "answer": "stay",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 14,
+     "answer": "strong",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 17,
+     "answer": "three",
+     "type": "number",
+     "inVideo": false,
+     "accept": [
+      "3"
+     ]
+    },
+    {
+     "index": 24,
+     "answer": "ease",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 25,
+     "answer": "off",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'after which' links: AF-ter-WICH. 'ease off' — the S sounds like Z: EEZ-off.",
+   "audio": "C026_D02.mp3"
+  },
+  {
+   "id": "D3",
+   "text": "East Africa and South America have been hit by deadly floods, while Southeast Asia is running short of water.",
+   "blanks": [
+    {
+     "index": 6,
+     "answer": "been",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 7,
+     "answer": "hit",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 9,
+     "answer": "deadly",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "floods",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 11,
+     "answer": "while",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 15,
+     "answer": "running",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 16,
+     "answer": "short",
+     "type": "vocab",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'have been hit by' is quick: hav-bin-HIT-by. 'running short of water' — OF is tiny: SHOR-duv-WAW-ter.",
+   "audio": "C026_D03.mp3"
+  },
+  {
+   "id": "D4",
+   "text": "Ecuador has declared a state of emergency after the floods, and in Southeast Asia and the South-West Pacific the drought has already taken its toll.",
+   "blanks": [
+    {
+     "index": 2,
+     "answer": "declared",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 4,
+     "answer": "state",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 6,
+     "answer": "emergency",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 17,
+     "answer": "Pacific",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 19,
+     "answer": "drought",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 22,
+     "answer": "taken",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 24,
+     "answer": "toll",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'state of emergency' — OF is tiny: STAY-tuv-ih-MER-jun-see. 'taken its toll' links: TAY-kuh-nits-TOHL.",
+   "audio": "C026_D04.mp3"
+  },
+  {
+   "id": "D5",
+   "text": "El Niño should weaken in the coming months, but 2027 is on track to be even hotter than 2026.",
+   "blanks": [
+    {
+     "index": 3,
+     "answer": "weaken",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 6,
+     "answer": "coming",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 11,
+     "answer": "on",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 12,
+     "answer": "track",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 15,
+     "answer": "even",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 16,
+     "answer": "hotter",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 17,
+     "answer": "than",
+     "type": "function",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'on track to be' runs together: on-TRAK-tuh-bee. 'hotter than' — THAN is weak: HOT-er-thun.",
+   "audio": "C026_D05.mp3"
+  },
+  {
+   "id": "D6",
+   "text": "That is a worrying outlook, because 2026 is already one of the hottest years on record.",
+   "blanks": [
+    {
+     "index": 3,
+     "answer": "worrying",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 4,
+     "answer": "outlook",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 5,
+     "answer": "because",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 8,
+     "answer": "already",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 12,
+     "answer": "hottest",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 14,
+     "answer": "on",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 15,
+     "answer": "record",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'one of the' is quick: WUN-uv-thuh. 'on record' — stress on REC: on-REK-erd.",
+   "audio": "C026_D06.mp3"
+  }
+ ],
+ "vocab": [
+  {
+   "term": "be about to",
+   "meaning": "to be just going to do something very soon",
+   "example": "Hurry, the train is about to leave."
+  },
+  {
+   "term": "reach its peak",
+   "meaning": "to get to its highest or strongest point",
+   "example": "Traffic reaches its peak at six in the evening."
+  },
+  {
+   "term": "weather agency",
+   "meaning": "an official office that studies and reports the weather",
+   "example": "The weather agency warned of heavy snow."
+  },
+  {
+   "term": "be hit by",
+   "meaning": "to be struck or damaged by something bad",
+   "example": "The town was hit by a big storm last night."
+  },
+  {
+   "term": "deadly",
+   "meaning": "causing death",
+   "example": "The road is deadly in winter, so drive slowly."
+  },
+  {
+   "term": "run short of",
+   "meaning": "to have less and less of something, so it may soon be gone",
+   "example": "We are running short of milk again."
+  },
+  {
+   "term": "weaken",
+   "meaning": "to become less strong",
+   "example": "The wind weakened after midnight."
+  },
+  {
+   "term": "be on track to",
+   "meaning": "to be likely to reach a result if things continue as now",
+   "example": "She is on track to finish the book by Friday."
+  },
+  {
+   "term": "even hotter",
+   "meaning": "'even' before -er makes the comparison stronger: hotter than something already hot",
+   "example": "Yesterday was hot, and today is even hotter."
+  },
+  {
+   "term": "ease off",
+   "meaning": "to slowly become less strong or less busy",
+   "example": "The rain should ease off by the afternoon."
+  },
+  {
+   "term": "state of emergency",
+   "meaning": "a special situation the government declares when there is great danger",
+   "example": "The city declared a state of emergency after the earthquake."
+  },
+  {
+   "term": "take its toll",
+   "meaning": "to cause harm or damage, little by little, over time",
+   "example": "The long hours are taking their toll on her health."
+  },
+  {
+   "term": "on record",
+   "meaning": "the biggest, hottest, and so on, among all the records ever kept",
+   "example": "It was the wettest June on record."
+  }
+ ],
+ "moreFromEmily": [
+  {
+   "kind": "linking",
+   "phrase": "is about to reach",
+   "soundsLike": "iz-uh-BOUT-tuh-REECH",
+   "sentence": "D1",
+   "note": "Four small words become one sound. 'to' is just 'tuh'."
+  },
+  {
+   "kind": "linking",
+   "phrase": "running short of water",
+   "soundsLike": "RUN-ing-SHOR-duv-WAW-ter",
+   "sentence": "D3",
+   "note": "'of' almost disappears, and the T in 'short' turns soft."
+  },
+  {
+   "kind": "word",
+   "word": "on track to",
+   "stress": "on-TRAK-tuh",
+   "meaning": "going the right way to reach a result",
+   "example": "I'm on track to finish today.",
+   "sentence": "D5"
+  },
+  {
+   "kind": "linking",
+   "phrase": "taken its toll",
+   "soundsLike": "TAY-kuh-nits-TOHL",
+   "sentence": "D4",
+   "note": "The N in 'taken' joins 'its': tay-kuh-NITS."
+  },
+  {
+   "kind": "word",
+   "word": "ease off",
+   "stress": "EEZ-off",
+   "meaning": "to slowly get weaker or calmer",
+   "example": "The pain eased off after an hour.",
+   "sentence": "D2"
+  },
+  {
+   "kind": "word",
+   "word": "outlook",
+   "stress": "OUT-look",
+   "meaning": "what is likely to happen in the future",
+   "example": "The outlook for the weekend is sunny.",
+   "sentence": "D6"
+  }
+ ]
+}
