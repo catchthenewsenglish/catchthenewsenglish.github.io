@@ -1,0 +1,454 @@
+{
+ "code": "CTNE 027",
+ "episode": 27,
+ "newsDate": "2026-12-31",
+ "publishDate": "2027-01-04",
+ "title": "Are Tesla's Soccer Robots Really Humans in Suits?",
+ "field": "Science & Tech",
+ "reporter": "Sarah Jenkins",
+ "youtubeId": "IZY_xUmml7U",
+ "thumbnail": "C027_thumb.jpg",
+ "worksheetUrl": "",
+ "sentences": [
+  {
+   "id": "D1",
+   "text": "Tesla has released a video of its new humanoid robots playing soccer and carrying a sofa.",
+   "blanks": [
+    {
+     "index": 2,
+     "answer": "released",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 4,
+     "answer": "video",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 7,
+     "answer": "new",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 9,
+     "answer": "robots",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 10,
+     "answer": "playing",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 13,
+     "answer": "carrying",
+     "type": "vocab",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'released a' links: ri-LEE-stuh. 'of its' sounds like uh-VITS.",
+   "audio": "C027_D01.mp3"
+  },
+  {
+   "id": "D2",
+   "text": "In one scene, a robot fails to grab a small object on the floor, then adjusts its feet and gets it on the second try.",
+   "blanks": [
+    {
+     "index": 2,
+     "answer": "scene",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 5,
+     "answer": "fails",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 7,
+     "answer": "grab",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 10,
+     "answer": "object",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 13,
+     "answer": "floor",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 15,
+     "answer": "adjusts",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 17,
+     "answer": "feet",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 23,
+     "answer": "second",
+     "type": "number",
+     "inVideo": false,
+     "accept": [
+      "2nd"
+     ]
+    }
+   ],
+   "soundNote": "'fails to grab a' links: FAYLZ-tuh-GRA-buh. 'gets it on the' runs together: GET-si-don-thuh.",
+   "audio": "C027_D02.mp3"
+  },
+  {
+   "id": "D3",
+   "text": "They move so much like us that some people are convinced they're really humans in robot suits.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "move",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 3,
+     "answer": "much",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 4,
+     "answer": "like",
+     "type": "function",
+     "inVideo": true
+    },
+    {
+     "index": 8,
+     "answer": "people",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 10,
+     "answer": "convinced",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 12,
+     "answer": "really",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 16,
+     "answer": "suits",
+     "type": "vocab",
+     "inVideo": true
+    }
+   ],
+   "soundNote": "'like us' links: LY-kus. 'are convinced' — ARE is weak: er-kun-VINST.",
+   "audio": "C027_D03.mp3"
+  },
+  {
+   "id": "D4",
+   "text": "The doubts didn't come out of nowhere: Elon Musk later admitted that a 2024 clip of a robot folding a shirt wasn't autonomous.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "doubts",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 4,
+     "answer": "out",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 6,
+     "answer": "nowhere",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 9,
+     "answer": "later",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 10,
+     "answer": "admitted",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 14,
+     "answer": "clip",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 18,
+     "answer": "folding",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 21,
+     "answer": "wasn't",
+     "type": "function",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'out of nowhere' — OF is tiny: OW-tuh-NO-wair. 'folding a' links: FOLD-ing-uh.",
+   "audio": "C027_D04.mp3"
+  },
+  {
+   "id": "D5",
+   "text": "Tesla says they're real robots with no one pulling the strings, but outside experts have yet to confirm that.",
+   "blanks": [
+    {
+     "index": 3,
+     "answer": "real",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 7,
+     "answer": "one",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 8,
+     "answer": "pulling",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 10,
+     "answer": "strings",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 12,
+     "answer": "outside",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 13,
+     "answer": "experts",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 15,
+     "answer": "yet",
+     "type": "vocab",
+     "inVideo": true
+    },
+    {
+     "index": 17,
+     "answer": "confirm",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'no one' sounds like NO-wun. 'have yet to' — TO is weak: hav-YET-tuh.",
+   "audio": "C027_D05.mp3"
+  },
+  {
+   "id": "D6",
+   "text": "For now, the robot isn't for sale, and deliveries to other companies aren't expected until around the end of 2027.",
+   "blanks": [
+    {
+     "index": 1,
+     "answer": "now",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 6,
+     "answer": "sale",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 8,
+     "answer": "deliveries",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 10,
+     "answer": "other",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 11,
+     "answer": "companies",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 13,
+     "answer": "expected",
+     "type": "vocab",
+     "inVideo": false
+    },
+    {
+     "index": 14,
+     "answer": "until",
+     "type": "function",
+     "inVideo": false
+    },
+    {
+     "index": 17,
+     "answer": "end",
+     "type": "vocab",
+     "inVideo": false
+    }
+   ],
+   "soundNote": "'isn't for sale' — FOR is weak: IZ-nt-fer-SAYL. 'end of' links: EN-duv.",
+   "audio": "C027_D06.mp3"
+  }
+ ],
+ "vocab": [
+  {
+   "term": "release",
+   "meaning": "to make something public so that people can see or buy it",
+   "example": "The band released a new song last night."
+  },
+  {
+   "term": "humanoid",
+   "meaning": "shaped like a human, with a head, two arms and two legs",
+   "example": "A humanoid robot greeted us at the door."
+  },
+  {
+   "term": "fail to",
+   "meaning": "to not do something that you tried or needed to do",
+   "example": "He failed to catch the last bus."
+  },
+  {
+   "term": "grab",
+   "meaning": "to take hold of something quickly with your hand",
+   "example": "Grab my hand, or you'll fall."
+  },
+  {
+   "term": "adjust",
+   "meaning": "to change something a little so that it works better",
+   "example": "She adjusted the chair and sat down."
+  },
+  {
+   "term": "on the second try",
+   "meaning": "the second time you do it, after the first time didn't work",
+   "example": "I passed the driving test on the second try."
+  },
+  {
+   "term": "be convinced",
+   "meaning": "to feel completely sure that something is true",
+   "example": "I'm convinced someone ate my sandwich."
+  },
+  {
+   "term": "come out of nowhere",
+   "meaning": "to appear suddenly, with no reason that you can see",
+   "example": "That storm came out of nowhere."
+  },
+  {
+   "term": "admit",
+   "meaning": "to say that something is true, even if you don't want to",
+   "example": "He admitted that he broke the cup."
+  },
+  {
+   "term": "autonomous",
+   "meaning": "working by itself, with no person controlling it",
+   "example": "The autonomous bus has no driver."
+  },
+  {
+   "term": "pull the strings",
+   "meaning": "to control people or things in secret, from behind",
+   "example": "The son is the boss, but his mother pulls the strings."
+  },
+  {
+   "term": "outside expert",
+   "meaning": "a person who knows a lot and does not work for the company",
+   "example": "The school asked an outside expert to check the building."
+  },
+  {
+   "term": "have yet to",
+   "meaning": "to not have done something so far",
+   "example": "We have yet to choose a name for the dog."
+  },
+  {
+   "term": "for sale",
+   "meaning": "ready for people to buy",
+   "example": "Is that old bike for sale?"
+  }
+ ],
+ "moreFromEmily": [
+  {
+   "kind": "linking",
+   "phrase": "so much like us",
+   "soundsLike": "so-much-LY-kus",
+   "sentence": "D3",
+   "note": "'like' and 'us' become one word: LY-kus."
+  },
+  {
+   "kind": "word",
+   "word": "pull the strings",
+   "stress": "PULL-thuh-STRINGZ",
+   "meaning": "to control things in secret, like a hand above a puppet",
+   "example": "In my house, the cat pulls the strings.",
+   "sentence": "D5"
+  },
+  {
+   "kind": "linking",
+   "phrase": "have yet to confirm",
+   "soundsLike": "hav-YET-tuh-kun-FURM",
+   "sentence": "D5",
+   "note": "There is no 'not' here, but it means 'not so far'. Listen for 'yet to'."
+  },
+  {
+   "kind": "linking",
+   "phrase": "gets it on the second try",
+   "soundsLike": "GET-si-don-thuh-SEK-und-TRY",
+   "sentence": "D2",
+   "note": "Three small words slide together before 'second try'."
+  },
+  {
+   "kind": "word",
+   "word": "out of nowhere",
+   "stress": "OW-tuh-NO-wair",
+   "meaning": "suddenly, with no clear reason",
+   "example": "A dog ran out of nowhere.",
+   "sentence": "D4"
+  },
+  {
+   "kind": "word",
+   "word": "autonomous",
+   "stress": "aw-TON-uh-mus",
+   "meaning": "working by itself",
+   "example": "Is this car autonomous?",
+   "sentence": "D4"
+  }
+ ]
+}
